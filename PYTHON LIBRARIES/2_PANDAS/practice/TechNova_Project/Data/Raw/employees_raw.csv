@@ -1,0 +1,427 @@
+employee_id,employee_name,department,job_title,location,hire_date,employment_status,exit_date,annual_salary_inr,employment_type
+EMP0001,Aarav Mehta,Finance,Financial Analyst,Hyderabad,2020-05-10,Active,,779000.0,Full-time
+EMP0002,Ishita Das,Data,Data Engineer,Bengaluru,2021-07-18,Active,,1049000.0,Intern
+EMP0003,Aarav Patel,Sales,Sales Executive,Hyderabad,2021-02-04,Active,,567000.0,Full-time
+EMP0004,Tara Reddy,Marketing,Marketing Specialist,Chennai,2020-12-31,Active,,510000.0,Contract
+EMP0005,Ira Mehta,Data,Data Scientist,Bengaluru,2022-06-27,Active,,1105000.0,Full-time
+EMP0006,Arjun Mehta,Finance,Accountant,Hyderabad,2023-12-10,Active,,737000.0,Full-time
+EMP0007,Ishita Patel,Operations,Operations Manager,Gurugram,2019-04-12,Active,,731000.0,Full-time
+EMP0008,Neel Mehta,HR,Talent Acquisition Specialist,Bengaluru,2021-05-23,Active,,343000.0,Intern
+EMP0009,Kunal Patel,Sales,Sales Executive,Chennai,2018-11-27,Active,,578000.0,Contract
+EMP0010,Ira Reddy,Operations,Operations Manager,Bengaluru,2022-01-22,Resigned,2024-03-27,880000.0,Full-time
+EMP0011,Sana Patel,Finance,Financial Analyst,Hyderabad,2023-11-06,Active,,595000.0,Full-time
+EMP0012,Reyansh Verma,Sales,Account Manager,Hyderabad,2018-05-11,Active,,331000.0,Contract
+EMP0013,Rohan Patel,HR,HR Executive,Chennai,2022-08-13,Active,,677000.0,Intern
+EMP0014,Meera Gupta,Data,Data Engineer,Gurugram,2020-02-09,Active,,773000.0,Contract
+EMP0015,Arjun Sharma,HR,HR Executive,Hyderabad,2024-07-19,Resigned,2028-06-16,358000.0,Full-time
+EMP0016,Kunal Mehta,engineering,Operations Manager,Bengaluru,2022-02-24,Active,,622000.0,Full-time
+EMP0017,Kabir Khan,,SEO Analyst,Gurugram,2025-10-24,Active,,690000.0,Intern
+EMP0018,Rohan Gupta,Sales,Sales Executive,Hyderabad,2024-08-30,Active,,315000.0,Intern
+EMP0019,Ira Iyer,Marketing,SEO Analyst,Chennai,2021-04-30,Active,,300000.0,Contract
+EMP0020,Ananya Das,HR,HR Executive,Gurugram,2020-08-13,Active,,723000.0,Full-time
+EMP0021,Ishita Gupta,Operations,Operations Analyst,Hyderabad,2024-05-13,Active,,785000.0,Intern
+EMP0022,Kunal Iyer,Sales,Sales Executive,Chennai,2021-03-30,Active,,524000.0,Contract
+EMP0023,Tara Sharma,Marketing,SEO Analyst,Bengaluru,2019-04-05,Active,,483000.0,Intern
+EMP0024,Arjun Patel,Marketing,SEO Analyst,Pune,2018-01-22,Active,,,Contract
+EMP0025,Aarav Mehta,Data,Data Scientist,Chennai,2024-04-19,Active,,947000.0,Full-time
+EMP0026,Sana Das,Marketing,Marketing Specialist,Chennai,2020-01-18,Active,,739000.0,Full-time
+EMP0027,Diya Das,Data,Data Scientist,Chennai,2019-04-20,Active,,1050000.0,Full-time
+EMP0028,Nisha Sharma,Marketing,SEO Analyst,Bengaluru,2020-12-18,Active,,808000.0,Contract
+EMP0029,Meera Sharma,Operations,Operations Manager,Hyderabad,,Terminated,2026-04-15,752000.0,Intern
+EMP0030,Nisha Patel,Engineering,Software Engineer,Chennai,2023-08-10,Active,,1042000.0,Full-time
+EMP0031,Nisha Das,Sales ,Data Engineer,Hyderabad,2025-07-10,Active,,964000.0,Contract
+EMP0032,Kabir Das,Marketing,SEO Analyst,Hyderabad,2020-09-02,Active,,536000.0,Intern
+EMP0033,Aisha Khan,HR,Talent Acquisition Specialist,Chennai,2022-12-12,Active,,607000.0,Contract
+EMP0034,Meera Patel,Engineering,Software Engineer,Pune,2018-07-09,Active,,966000.0,Full-time
+EMP0035,Ira Reddy,Marketing,Marketing Specialist,Bengaluru,2025-06-27,Active,,736000.0,Full-time
+EMP0036,Meera Patel,Finance,Financial Analyst,Bengaluru,2019-07-17,Active,,621000.0,Contract
+EMP0037,Meera Mehta,Engineering,Engineering Manager,Gurugram,,Active,,846000.0,Full-time
+EMP0038,Ira Singh,Marketing,Marketing Specialist,Gurugram,2021-06-21,Resigned,2025-03-12,470000.0,Full-time
+EMP0039,Priya Reddy,Operations,Operations Manager,Bengaluru,2022-03-09,Resigned,2023-07-25,481000.0,Full-time
+EMP0040,Aisha Iyer,Finance,Accountant,Gurugram,2019-10-09,Active,,1158000.0,Contract
+EMP0041,Ishita Sharma,Operations,Operations Analyst,Gurugram,2023-08-31,Active,,751000.0,Intern
+EMP0042,Meera Reddy,HR,HR Executive,Hyderabad,2024-01-24,Resigned,2024-10-24,667000.0,Intern
+EMP0043,Priya Gupta,Sales,Sales Executive,Pune,2021-07-21,Active,,840000.0,Contract
+EMP0044,Reyansh Das,Data,Data Analyst,Bengaluru,2024-09-01,Active,,1367000.0,Full-time
+EMP0045,Aditya Reddy,Finance,Financial Analyst,Hyderabad,2019-08-24,Active,,810000.0,Contract
+EMP0046,Kabir Iyer,Sales,Account Manager,Bengaluru,2024-06-21,Active,,874000.0,Full-time
+EMP0047,Kunal Mehta,Sales,Sales Executive,Gurugram,2023-08-24,Resigned,2024-03-13,481000.0,Contract
+EMP0048,Ananya Reddy,Sales,Account Manager,Pune,2018-08-30,Resigned,2021-05-20,552000.0,Full-time
+EMP0049,Tara Sharma,Engineering,Engineering Manager,Pune,2023-08-04,Resigned,2024-09-04,1061000.0,Full-time
+EMP0050,Nisha Das,Engineering,Engineering Manager,Chennai,2025-09-25,Active,,602000.0,Full-time
+EMP0051,Aditya Gupta,Engineering,Engineering Manager,Bengaluru,2025-02-25,Active,,935000.0,Intern
+EMP0052,Meera Iyer,Engineering,Engineering Manager,Bengaluru,2021-09-25,Active,,1423000.0,Intern
+EMP0053,Neel Sharma,Data,Data Engineer,Chennai,,Active,,907000.0,Full-time
+EMP0054,Rohan Reddy,Sales,Account Manager,Pune,2021-10-22,Active,,656000.0,Full-time
+EMP0055,Ananya Mehta,HR,Talent Acquisition Specialist,Gurugram,2022-01-18,Active,,765000.0,Contract
+EMP0056,Aarav Khan,Operations,Operations Analyst,Chennai,2024-12-31,Resigned,2027-12-03,700000.0,Intern
+EMP0057,Tara Reddy,Engineering,Software Engineer,Chennai,2020-02-15,Active,,780000.0,Contract
+EMP0058,Aditya Reddy,Data,Data Scientist,Pune,2018-02-04,Resigned,2021-05-12,1222000.0,Contract
+EMP0059,Tara Mehta,Data,Data Scientist,Chennai,2024-03-03,Active,,881000.0,Intern
+EMP0060,Tara Mehta,Marketing,Marketing Specialist,Bengaluru,2023-05-10,Active,,537000.0,Full-time
+EMP0061,Ishita Das,HR,HR Executive,Hyderabad,2022-05-05,Active,,501000.0,Contract
+EMP0062,Arjun Reddy,HR,HR Executive,Pune,2020-10-18,Active,,498000.0,Intern
+EMP0063,Vivaan Patel,Sales,Account Manager,Gurugram,2025-02-26,Active,,582000.0,Contract
+EMP0064,Arjun Gupta,Engineering,Software Engineer,Pune,2021-02-03,Active,,1088000.0,Full-time
+EMP0065,Tara Iyer,Finance,Accountant,Chennai,2022-02-09,Active,,537000.0,Full-time
+EMP0066,Ananya Das,Engineering,Software Engineer,Bengaluru,2019-12-04,Active,,755000.0,Contract
+EMP0067,Priya Gupta,Sales ,Marketing Specialist,Bengaluru,2024-09-15,Active,,390000.0,Contract
+EMP0068,Aisha Reddy,HR,HR Executive,Hyderabad,2025-08-09,Active,,721000.0,Intern
+EMP0069,Tara Iyer,Engineering,QA Engineer,Chennai,2022-04-29,Active,,742000.0,Intern
+EMP0070,Diya Gupta,Data,Data Analyst,Gurugram,2018-06-11,Active,,1088000.0,Full-time
+EMP0071,Arjun Iyer,Data,Data Engineer,Hyderabad,2018-07-21,Active,,1049000.0,Contract
+EMP0072,Ishita Iyer,Data,Data Engineer,Bengaluru,2023-06-05,Active,,1225000.0,Contract
+EMP0073,Reyansh Verma,Data,Data Analyst,Pune,2020-09-22,Active,,906000.0,Full-time
+EMP0074,Kabir Iyer,Data,Data Analyst,Pune,2024-05-06,Active,,751000.0,Contract
+EMP0075,Rohan Verma,Operations,Operations Analyst,Chennai,2020-03-26,Resigned,2021-09-03,407000.0,Contract
+EMP0076,Aarav Patel,Finance,Accountant,Pune,2019-04-01,Active,,300000.0,Full-time
+EMP0077,Vivaan Patel,Marketing,SEO Analyst,Chennai,2021-06-29,Active,,401000.0,Contract
+EMP0078,Priya Singh,HR,Talent Acquisition Specialist,Chennai,2020-10-13,Resigned,2023-09-03,518000.0,Full-time
+EMP0079,Rohan Sharma,Sales,Sales Executive,Gurugram,2024-06-01,Active,,622000.0,Full-time
+EMP0080,Aisha Iyer,Marketing,Marketing Specialist,Bengaluru,2025-07-30,Active,,641000.0,Intern
+EMP0081,Ishita Mehta,HR,Talent Acquisition Specialist,Chennai,2018-12-04,Active,,405000.0,Contract
+EMP0082,Arjun Iyer,Finance,Accountant,Pune,2020-05-28,Active,,742000.0,Intern
+EMP0083,Priya Iyer,Data,Data Analyst,Hyderabad,2020-12-12,Active,,799000.0,Intern
+EMP0084,Kunal Das,Marketing,SEO Analyst,Bengaluru,2020-03-02,Active,,719000.0,Contract
+EMP0085,Priya Singh,HR,HR Executive,Chennai,2024-03-14,Active,,468000.0,Intern
+EMP0086,Reyansh Khan,HR,Talent Acquisition Specialist,Hyderabad,2020-02-03,Active,,470000.0,Intern
+EMP0087,Aditya Mehta,Sales,Sales Executive,Chennai,2024-02-14,Resigned,2028-05-27,713000.0,Intern
+EMP0088,Aditya Reddy,Finance,Accountant,Pune,2019-01-15,Active,,702000.0,Full-time
+EMP0089,Ananya Sharma,Operations,Operations Analyst,Bengaluru,2019-05-08,Active,,583000.0,Full-time
+EMP0090,Reyansh Iyer,Sales,Sales Executive,Chennai,2021-03-26,Active,,491000.0,Full-time
+EMP0091,Nisha Iyer,Finance,Accountant,Hyderabad,2023-08-25,Active,,1096000.0,Full-time
+EMP0092,Ishita Iyer,Finance,Financial Analyst,Hyderabad,2018-03-06,Active,,709000.0,Full-time
+EMP0093,Vivaan Das,Operations,Operations Manager,Hyderabad,2025-01-12,Active,,621000.0,Full-time
+EMP0094,Reyansh Das,Sales,Sales Executive,Chennai,2021-09-29,Active,,646000.0,Intern
+EMP0095,Neel Das,HR,Talent Acquisition Specialist,Gurugram,2021-02-26,Active,,573000.0,Intern
+EMP0096,Nisha Khan,Sales,Sales Executive,Pune,2023-07-21,Active,,629000.0,Full-time
+EMP0097,Dev Khan,Operations,Operations Manager,Hyderabad,2025-05-19,Active,,541000.0,Contract
+EMP0098,Sana Reddy,Sales,Sales Executive,Pune,2022-02-04,Active,,571000.0,Contract
+EMP0099,Ananya Gupta,HR,HR Executive,Hyderabad,2021-03-08,Active,,546000.0,Contract
+EMP0100,Kabir Patel,Finance,Financial Analyst,Gurugram,2022-03-03,Resigned,2026-08-16,,Contract
+EMP0101,Priya Sharma,HR,Talent Acquisition Specialist,Hyderabad,2025-03-25,Resigned,2029-07-16,350000.0,Contract
+EMP0102,Ira Iyer,Sales,Sales Executive,Gurugram,2019-01-27,Active,,750000.0,Full-time
+EMP0103,Kunal Iyer,HR,Talent Acquisition Specialist,Chennai,2022-08-26,Resigned,2025-11-05,718000.0,Intern
+EMP0104,Nisha Reddy,Finance,Financial Analyst,Pune,2019-02-23,Active,,300000.0,Contract
+EMP0105,Kunal Verma,Sales,Sales Executive,Gurugram,2024-05-25,Active,,569000.0,Intern
+EMP0106,Ananya Singh,Data,Data Scientist,Chennai,2019-01-14,Active,,300000.0,Full-time
+EMP0107,Aditya Iyer,Sales,Sales Executive,Hyderabad,2022-12-02,Active,,599000.0,Contract
+EMP0108,Rohan Iyer,Data,Data Analyst,Pune,,Active,,999000.0,Full-time
+EMP0109,Arjun Iyer,Sales,Account Manager,Pune,2023-09-20,Active,,568000.0,Contract
+EMP0110,Nisha Sharma,HR,HR Executive,Chennai,2023-12-23,Active,,523000.0,Full-time
+EMP0111,Aditya Sharma,HR,HR Executive,Bengaluru,2018-07-20,Active,,449000.0,Full-time
+EMP0112,Neel Gupta,Data,Data Analyst,Hyderabad,2023-02-07,Resigned,2024-01-14,1142000.0,Full-time
+EMP0113,Ira Reddy,Sales,Sales Executive,Gurugram,2020-02-19,Active,,598000.0,Intern
+EMP0114,Diya Singh,HR,Talent Acquisition Specialist,Chennai,2019-05-18,Active,,541000.0,Intern
+EMP0115,Diya Mehta,Finance,Financial Analyst,Bengaluru,2024-09-20,Resigned,2028-12-20,774000.0,Intern
+EMP0116,Ira Iyer,Engineering,QA Engineer,Gurugram,2022-10-18,Terminated,2026-02-10,747000.0,Intern
+EMP0117,Ira Reddy,Data,Data Analyst,Bengaluru,2020-03-15,Terminated,2021-08-04,1100000.0,Intern
+EMP0118,Neel Patel,Operations,Operations Manager,Chennai,2023-11-17,Active,,465000.0,Full-time
+EMP0119,Aisha Patel,HR,Talent Acquisition Specialist,Chennai,2025-06-24,Active,,561000.0,Intern
+EMP0120,Priya Khan,HR,HR Executive,Bengaluru,2023-03-11,Active,,534000.0,Contract
+EMP0121,Ananya Iyer,HR,Talent Acquisition Specialist,Hyderabad,2025-08-05,Active,,610000.0,Intern
+EMP0122,Neel Das,Sales ,SEO Analyst,Gurugram,2022-04-20,Resigned,2025-07-19,460000.0,Contract
+EMP0123,Arjun Reddy,Sales,Account Manager,Bengaluru,2020-08-18,Active,,773000.0,Contract
+EMP0124,Reyansh Singh,Sales,Sales Executive,Chennai,2025-04-14,Resigned,2028-10-26,739000.0,Intern
+EMP0125,Aarav Khan,Sales,Account Manager,Pune,2022-01-25,Resigned,2023-11-26,751000.0,Full-time
+EMP0126,Aisha Mehta,Sales,Sales Executive,Pune,2025-05-14,Resigned,2027-02-04,713000.0,Contract
+EMP0127,Tara Sharma,Marketing,SEO Analyst,Chennai,2020-10-25,Active,,376000.0,Full-time
+EMP0128,Priya Khan,Engineering,Software Engineer,Chennai,2019-05-18,Active,,721000.0,Full-time
+EMP0129,Nisha Khan,Finance,Accountant,Bengaluru,2025-09-15,Active,,735000.0,Full-time
+EMP0130,Kunal Reddy,HR,HR Executive,Pune,2019-02-02,Resigned,2019-12-29,463000.0,Intern
+EMP0131,Nisha Das,Marketing,SEO Analyst,Chennai,2020-05-20,Active,,643000.0,Contract
+EMP0132,Aisha Khan,Sales,Account Manager,Pune,2025-10-13,Active,,774000.0,Contract
+EMP0133,Ishita Reddy,HR,HR Executive,Pune,2019-01-28,Active,,613000.0,Full-time
+EMP0134,Kabir Reddy,Finance,Financial Analyst,Gurugram,2018-07-26,Active,,740000.0,Contract
+EMP0135,Ishita Reddy,Finance,Accountant,Pune,2020-11-04,Resigned,2024-02-19,469000.0,Full-time
+EMP0136,Sana Sharma,HR,HR Executive,Chennai,,Resigned,2027-07-03,687000.0,Full-time
+EMP0137,Vivaan Das,HR,HR Executive,Pune,2022-01-24,Active,,510000.0,Intern
+EMP0138,Nisha Patel,Data,Data Engineer,Bengaluru,2020-05-13,Resigned,2025-02-11,929000.0,Intern
+EMP0139,Nisha Khan,HR,Talent Acquisition Specialist,Pune,2025-08-22,Active,,395000.0,Full-time
+EMP0140,Nisha Patel,Engineering,QA Engineer,Bengaluru,2019-07-18,Active,,1247000.0,Contract
+EMP0141,Ira Sharma,Sales,Sales Executive,Hyderabad,2020-10-17,Active,,352000.0,Full-time
+EMP0142,Aditya Reddy,Operations,Operations Manager,Bengaluru,2018-04-06,Active,,851000.0,Intern
+EMP0143,Neel Singh,Operations,Operations Manager,Chennai,2023-04-08,Active,,648000.0,Full-time
+EMP0144,Reyansh Khan,Operations,Operations Manager,Pune,2022-10-24,Active,,606000.0,Intern
+EMP0145,Ira Singh,Sales,Account Manager,Bengaluru,2024-12-07,Active,,572000.0,Intern
+EMP0146,Kabir Reddy,Finance,Financial Analyst,Pune,2024-03-28,Active,,761000.0,Intern
+EMP0147,Meera Gupta,Engineering,Software Engineer,,2025-08-28,Active,,892000.0,Full-time
+EMP0148,Priya Khan,Data,Data Analyst,Chennai,2022-08-06,Active,,1180000.0,Contract
+EMP0149,Meera Mehta,HR,HR Executive,Pune,2019-06-25,Active,,563000.0,Intern
+EMP0150,Aditya Reddy,Operations,Operations Manager,Pune,2020-11-25,Active,,640000.0,Intern
+EMP0151,Priya Patel,Marketing,Marketing Specialist,Chennai,2025-01-16,Active,,552000.0,Full-time
+EMP0152,Rohan Gupta,Finance,Financial Analyst,Bengaluru,2021-03-29,Active,,691000.0,Full-time
+EMP0153,Neel Singh,Data,Data Scientist,Pune,2022-09-19,Resigned,2023-11-09,1014000.0,Contract
+EMP0154,Sana Iyer,Engineering,QA Engineer,Pune,2022-12-25,Active,,561000.0,Intern
+EMP0155,Reyansh Patel,Marketing,SEO Analyst,Chennai,2025-03-10,Active,,420000.0,Full-time
+EMP0156,Neel Mehta,Sales,Account Manager,Bengaluru,2025-06-22,Active,,582000.0,Full-time
+EMP0157,Ira Singh,Data,Data Engineer,Bengaluru,2025-02-17,Active,,740000.0,Intern
+EMP0158,Ira Sharma,Operations,Operations Manager,Hyderabad,2022-05-17,Active,,872000.0,Contract
+EMP0159,Rohan Gupta,Marketing,SEO Analyst,Chennai,2025-05-17,Active,,745000.0,Contract
+EMP0160,Aditya Khan,Finance,Accountant,Pune,2020-03-06,Active,,877000.0,Contract
+EMP0161,Ishita Gupta,HR,Talent Acquisition Specialist,Pune,2020-11-17,Active,,564000.0,Contract
+EMP0162,Sana Iyer,Finance,Accountant,Chennai,2022-07-02,Active,,902000.0,Full-time
+EMP0163,Arjun Mehta,Sales,Sales Executive,Pune,2021-09-25,Terminated,2022-04-26,648000.0,Full-time
+EMP0164,Dev Sharma,Operations,Operations Manager,Chennai,2023-06-05,Active,,805000.0,Contract
+EMP0165,Kabir Das,Sales,Sales Executive,Pune,2021-09-16,Active,,936000.0,Intern
+EMP0166,Reyansh Sharma,Operations,Operations Manager,Hyderabad,2022-07-22,Active,,717000.0,Contract
+EMP0167,Sana Khan,Marketing,Marketing Specialist,Gurugram,2022-03-10,Resigned,2023-08-13,538000.0,Full-time
+EMP0168,Neel Reddy,Engineering,Engineering Manager,Hyderabad,2023-08-01,Resigned,2024-02-23,1004000.0,Contract
+EMP0169,Tara Iyer,Marketing,Marketing Specialist,Bengaluru,2022-02-05,Active,,813000.0,Full-time
+EMP0170,Reyansh Patel,Operations,Operations Analyst,Hyderabad,2024-02-16,Active,,834000.0,Contract
+EMP0171,Dev Mehta,Finance,Accountant,Gurugram,2021-11-09,Active,,545000.0,Contract
+EMP0172,Reyansh Das,Sales,Sales Executive,Hyderabad,2021-11-01,Active,,722000.0,Contract
+EMP0173,Dev Gupta,Data,Data Engineer,Bengaluru,2021-07-30,Active,,916000.0,Contract
+EMP0174,Arjun Das,Operations,Operations Manager,Pune,2025-05-04,Active,,730000.0,Full-time
+EMP0175,Ira Singh,HR,Talent Acquisition Specialist,Gurugram,2025-04-29,Terminated,2030-03-13,596000.0,Full-time
+EMP0176,Aisha Verma,Sales,Account Manager,Chennai,2020-08-30,Active,,,Intern
+EMP0177,Arjun Reddy,Sales,Account Manager,Hyderabad,2022-11-04,Active,,703000.0,Intern
+EMP0178,Priya Sharma,Sales,Sales Executive,Pune,2021-07-06,Active,,633000.0,Intern
+EMP0179,Kunal Gupta,Sales,Account Manager,Gurugram,2019-12-11,Resigned,2022-04-14,617000.0,Full-time
+EMP0180,Ira Verma,Data,Data Engineer,Bengaluru,2022-01-19,Resigned,2025-08-27,1202000.0,Contract
+EMP0181,Reyansh Sharma,Engineering,Engineering Manager,Hyderabad,2021-12-05,Active,,1048000.0,Contract
+EMP0182,Aditya Khan,Operations,Operations Analyst,Pune,2019-10-11,Active,,824000.0,Contract
+EMP0183,Aditya Verma,Marketing,SEO Analyst,Chennai,2018-11-14,Active,,583000.0,Contract
+EMP0184,Tara Sharma,HR,Talent Acquisition Specialist,Chennai,2021-06-11,Active,,617000.0,Full-time
+EMP0185,Sana Reddy,Data,Data Engineer,Bengaluru,2019-11-15,Active,,583000.0,Contract
+EMP0186,Ishita Khan,Engineering,Engineering Manager,Hyderabad,2019-10-26,Active,,875000.0,Intern
+EMP0187,Vivaan Verma,HR,HR Executive,Bengaluru,2023-06-22,Active,,400000.0,Contract
+EMP0188,Priya Gupta,HR,Talent Acquisition Specialist,Hyderabad,2022-06-20,Active,,567000.0,Intern
+EMP0189,Diya Gupta,Sales,Sales Executive,,2022-02-04,Active,,683000.0,Intern
+EMP0190,Neel Reddy,Operations,Operations Manager,Gurugram,2021-02-10,Active,,651000.0,Intern
+EMP0191,Reyansh Mehta,,Data Analyst,Gurugram,2023-01-28,Active,,849000.0,Contract
+EMP0192,Reyansh Mehta,Finance,Financial Analyst,Chennai,2022-03-01,Active,,1053000.0,Full-time
+EMP0193,Aisha Singh,Engineering,QA Engineer,Pune,2024-10-25,Active,,648000.0,Intern
+EMP0194,Reyansh Mehta,Sales,Account Manager,,2019-07-18,Active,,459000.0,Contract
+EMP0195,Ishita Reddy,Operations,Operations Manager,Gurugram,2021-07-15,Active,,845000.0,Intern
+EMP0196,Sana Sharma,HR,Talent Acquisition Specialist,Gurugram,2022-06-25,Active,,464000.0,Contract
+EMP0197,Vivaan Singh,Engineering,Engineering Manager,Gurugram,2019-11-30,Active,,712000.0,Contract
+EMP0198,Neel Verma,Operations,Operations Analyst,Hyderabad,2023-12-01,Active,,934000.0,Intern
+EMP0199,Rohan Gupta,Data,Data Engineer,Bengaluru,2018-01-02,Active,,1156000.0,Intern
+EMP0200,Sana Khan,Finance,Financial Analyst,Bengaluru,2019-10-04,Resigned,2022-06-26,608000.0,Intern
+EMP0201,Aditya Mehta,HR,HR Executive,Pune,2024-03-17,Active,,390000.0,Intern
+EMP0202,Kabir Gupta,Sales,Sales Executive,Chennai,2022-05-09,Active,,617000.0,Contract
+EMP0203,Diya Mehta,Marketing,SEO Analyst,Gurugram,2020-05-04,Resigned,2022-08-22,740000.0,Contract
+EMP0204,Ishita Khan,Finance,Accountant,Bengaluru,,Active,,,Full-time
+EMP0205,Kunal Das,Operations,Operations Analyst,Pune,2024-08-29,Resigned,2027-10-28,,Full-time
+EMP0206,Aarav Mehta,Operations,Operations Manager,Chennai,2022-07-20,Active,,746000.0,Full-time
+EMP0207,Rohan Singh,Sales,Account Manager,Gurugram,2021-02-27,Active,,585000.0,Intern
+EMP0208,Meera Khan,HR,HR Executive,Bengaluru,2020-12-12,Active,,626000.0,Intern
+EMP0209,Neel Reddy,Marketing,SEO Analyst,Bengaluru,2022-09-04,Active,,398000.0,Intern
+EMP0210,Sana Iyer,Operations,Operations Manager,Bengaluru,2025-08-09,Active,,,Full-time
+EMP0211,Sana Khan,Engineering,Software Engineer,Bengaluru,2022-08-23,Terminated,2024-01-19,1062000.0,Full-time
+EMP0212,Ananya Iyer,Data,Data Engineer,Gurugram,2022-09-30,Active,,977000.0,Contract
+EMP0213,Ira Gupta,Finance,Accountant,Gurugram,2021-12-10,Active,,533000.0,Intern
+EMP0214,Neel Iyer,Engineering,QA Engineer,Pune,2024-04-13,Active,,1108000.0,Full-time
+EMP0215,Kabir Khan,Finance,Accountant,Gurugram,2020-04-15,Resigned,2023-06-28,693000.0,Full-time
+EMP0216,Ishita Verma,Operations,Operations Manager,Chennai,2018-07-22,Active,,712000.0,Intern
+EMP0217,Kunal Mehta,HR,HR Executive,Hyderabad,2018-05-03,Active,,541000.0,Full-time
+EMP0218,Aditya Reddy,Operations,Operations Manager,Chennai,2019-02-05,Active,,529000.0,Full-time
+EMP0219,Meera Gupta,Engineering,QA Engineer,Chennai,2020-02-06,Active,,1333000.0,Full-time
+EMP0220,Kabir Singh,Engineering,Engineering Manager,Hyderabad,2018-10-21,Active,,967000.0,Full-time
+EMP0221,Neel Sharma,HR,HR Executive,Pune,2024-05-16,Active,,395000.0,Full-time
+EMP0222,Rohan Gupta,Data,Data Engineer,Bengaluru,2018-07-17,Active,,1245000.0,Intern
+EMP0223,Ananya Sharma,Operations,Operations Analyst,Pune,2023-04-15,Active,,503000.0,Full-time
+EMP0224,Aarav Gupta,Marketing,SEO Analyst,,2025-08-31,Active,,961000.0,Full-time
+EMP0225,Priya Das,Data,Data Engineer,Bengaluru,2024-01-01,Resigned,2027-03-11,966000.0,Intern
+EMP0226,Reyansh Verma,Engineering,QA Engineer,Chennai,2019-09-01,Active,,1100000.0,Intern
+EMP0227,Dev Reddy,Engineering,QA Engineer,Chennai,2021-02-21,Active,,848000.0,Full-time
+EMP0228,Reyansh Sharma,Finance,Accountant,Bengaluru,2018-07-06,Active,,720000.0,Contract
+EMP0229,Priya Patel,Operations,Operations Manager,Gurugram,2024-11-16,Active,,676000.0,Intern
+EMP0230,Aditya Verma,Sales,Sales Executive,Chennai,2022-11-30,Active,,374000.0,Full-time
+EMP0231,Rohan Singh,Engineering,Software Engineer,Chennai,2019-10-22,Active,,771000.0,Intern
+EMP0232,Kunal Singh,Finance,Accountant,Chennai,2025-09-12,Active,,860000.0,Contract
+EMP0233,Ishita Patel,Sales,Account Manager,Chennai,2023-05-10,Active,,774000.0,Intern
+EMP0234,Priya Khan,Operations,Operations Analyst,Hyderabad,2024-09-16,Active,,658000.0,Contract
+EMP0235,Kunal Iyer,HR,Talent Acquisition Specialist,Bengaluru,2021-10-01,Resigned,2023-02-03,386000.0,Contract
+EMP0236,Rohan Verma,Sales,Account Manager,Hyderabad,2023-06-10,Active,,733000.0,Intern
+EMP0237,Aditya Patel,Sales,Sales Executive,Bengaluru,2022-03-15,Active,,686000.0,Contract
+EMP0238,Aisha Gupta,Engineering,Engineering Manager,Chennai,2018-05-27,Active,,896000.0,Full-time
+EMP0239,Ishita Iyer,Marketing,SEO Analyst,Pune,2022-10-01,Active,,684000.0,Intern
+EMP0240,Vivaan Mehta,Operations,Operations Manager,Chennai,2023-01-18,Active,,596000.0,Contract
+EMP0241,Ira Das,HR,HR Executive,Hyderabad,2019-05-04,Active,,547000.0,Full-time
+EMP0242,Meera Patel,Finance,Accountant,Pune,2023-05-14,Resigned,2024-08-07,614000.0,Intern
+EMP0243,Rohan Singh,HR,HR Executive,Hyderabad,2022-07-22,Active,,496000.0,Contract
+EMP0244,Neel Mehta,Operations,Operations Analyst,Bengaluru,2025-02-11,Active,,818000.0,Full-time
+EMP0245,Arjun Verma,HR,Talent Acquisition Specialist,Bengaluru,2024-07-13,Resigned,2025-01-11,741000.0,Full-time
+EMP0246,Ira Iyer,Operations,Operations Analyst,Bengaluru,2019-10-03,Active,,548000.0,Full-time
+EMP0247,Aditya Das,Finance,Financial Analyst,Hyderabad,2022-12-08,Active,,413000.0,Contract
+EMP0248,Arjun Gupta,Sales,Account Manager,Pune,2024-11-25,Active,,607000.0,Contract
+EMP0249,Ira Singh,Finance,Accountant,Bengaluru,2023-05-24,Active,,770000.0,Full-time
+EMP0250,Neel Sharma,Data,Data Analyst,Bengaluru,2024-01-08,Active,,1105000.0,Contract
+EMP0251,Nisha Singh,Sales,Account Manager,Gurugram,2021-12-09,Active,,422000.0,Contract
+EMP0252,Dev Patel,HR,HR Executive,Pune,2022-06-23,Active,,627000.0,Contract
+EMP0253,Ira Khan,Engineering,QA Engineer,Chennai,2018-09-20,Active,,851000.0,Intern
+EMP0254,Meera Iyer,HR,HR Executive,Chennai,2022-11-23,Resigned,2026-01-09,443000.0,Full-time
+EMP0255,Sana Reddy,Engineering,Software Engineer,Hyderabad,2024-01-01,Active,,1094000.0,Contract
+EMP0256,Ishita Sharma,HR,Talent Acquisition Specialist,Gurugram,2024-07-21,Terminated,2028-09-03,524000.0,Intern
+EMP0257,Ananya Iyer,Sales,Sales Executive,Chennai,2019-09-16,Active,,768000.0,Intern
+EMP0258,Tara Verma,Data,Data Engineer,Bengaluru,2020-10-13,Active,,993000.0,Contract
+EMP0259,Priya Sharma,Operations,Operations Analyst,Gurugram,2020-05-30,Active,,599000.0,Full-time
+EMP0260,Ira Iyer,Operations,Operations Manager,Chennai,2023-08-12,Active,,530000.0,Contract
+EMP0261,Sana Patel,Finance,Accountant,Gurugram,2021-08-20,Active,,626000.0,Full-time
+EMP0262,Neel Khan,HR,HR Executive,Pune,2024-04-20,Active,,622000.0,Full-time
+EMP0263,Meera Iyer,Sales,Sales Executive,Chennai,2019-03-29,Active,,631000.0,Contract
+EMP0264,Kunal Mehta,Marketing,Marketing Specialist,Pune,2021-03-29,Resigned,2024-04-18,533000.0,Full-time
+EMP0265,Aditya Das,HR,HR Executive,Bengaluru,2023-08-19,Active,,617000.0,Intern
+EMP0266,Aisha Verma,Marketing,Marketing Specialist,Hyderabad,2022-08-10,Active,,517000.0,Full-time
+EMP0267,Rohan Reddy,Engineering,Software Engineer,Hyderabad,2024-03-05,Active,,801000.0,Intern
+EMP0268,Aditya Gupta,Data,Data Engineer,Gurugram,2021-02-28,Active,,914000.0,Contract
+EMP0269,Ira Singh,Operations,Operations Manager,Pune,2019-02-08,Active,,569000.0,Intern
+EMP0270,Reyansh Patel,HR,HR Executive,Gurugram,2024-01-09,Resigned,2026-05-27,407000.0,Contract
+EMP0271,Rohan Singh,Finance,Accountant,Bengaluru,2023-10-03,Active,,726000.0,Contract
+EMP0272,Sana Khan,Marketing,Marketing Specialist,Gurugram,2022-08-24,Active,,599000.0,Full-time
+EMP0273,Sana Patel,Engineering,QA Engineer,Bengaluru,2019-09-20,Active,,882000.0,Intern
+EMP0274,Reyansh Singh,Marketing,SEO Analyst,Chennai,2019-08-10,Active,,724000.0,Intern
+EMP0275,Ira Reddy,Engineering,QA Engineer,Pune,2022-07-07,Active,,1172000.0,Intern
+EMP0276,Vivaan Khan,Sales,Sales Executive,Bengaluru,2021-12-14,Active,,747000.0,Contract
+EMP0277,Dev Gupta,Finance,Financial Analyst,Bengaluru,2021-12-16,Active,,679000.0,Full-time
+EMP0278,Reyansh Das,Finance,Accountant,Chennai,2018-04-14,Active,,873000.0,Intern
+EMP0279,Aisha Mehta,Data,Data Scientist,Gurugram,2018-09-11,Active,,637000.0,Contract
+EMP0280,Neel Sharma,Operations,Operations Manager,Pune,2025-01-01,Active,,522000.0,Full-time
+EMP0281,Tara Iyer,HR,HR Executive,Pune,2022-02-05,Active,,476000.0,Contract
+EMP0282,Arjun Patel,Finance,Financial Analyst,Chennai,2018-04-09,Active,,695000.0,Intern
+EMP0283,Sana Iyer,Data,Data Scientist,Hyderabad,2024-01-10,Active,,1055000.0,Intern
+EMP0284,Sana Das,Finance,Financial Analyst,Gurugram,2023-02-28,Active,,669000.0,Intern
+EMP0285,Ananya Das,Operations,Operations Manager,Bengaluru,2023-04-04,Active,,496000.0,Intern
+EMP0286,Dev Verma,Finance,Accountant,Bengaluru,2020-05-27,Active,,850000.0,Contract
+EMP0287,Kabir Verma,HR,HR Executive,Gurugram,2018-12-04,Resigned,2021-12-01,521000.0,Full-time
+EMP0288,Ananya Patel,engineering,Data Analyst,Pune,2020-08-14,Active,,971000.0,Full-time
+EMP0289,Arjun Singh,Marketing,Marketing Specialist,Hyderabad,2022-09-01,Terminated,2024-10-12,531000.0,Intern
+EMP0290,Diya Gupta,Sales,Sales Executive,Chennai,2018-06-10,Active,,682000.0,Full-time
+EMP0291,Vivaan Iyer,Finance,Accountant,Pune,2022-05-23,Active,,839000.0,Intern
+EMP0292,Reyansh Singh,Finance,Financial Analyst,Pune,2025-10-19,Resigned,2029-12-23,705000.0,Intern
+EMP0293,Meera Das,Operations,Operations Manager,Hyderabad,2019-02-02,Active,,800000.0,Contract
+EMP0294,Kabir Verma,Operations,Operations Manager,Chennai,2021-07-24,Active,,465000.0,Contract
+EMP0295,Kunal Das,Sales,Account Manager,Chennai,2020-03-26,Active,,415000.0,Contract
+EMP0296,Neel Gupta,Data,Data Analyst,Pune,2022-03-08,Active,,1046000.0,Full-time
+EMP0297,Aisha Das,Finance,Accountant,Bengaluru,2023-04-04,Active,,736000.0,Intern
+EMP0298,Sana Patel,Operations,Operations Analyst,Hyderabad,2021-11-16,Active,,661000.0,Contract
+EMP0299,Priya Patel,Sales,Sales Executive,Hyderabad,2021-03-04,Resigned,2026-01-11,783000.0,Contract
+EMP0300,Priya Sharma,HR,HR Executive,Gurugram,2021-05-03,Active,,601000.0,Intern
+EMP0301,Kunal Patel,HR,HR Executive,Pune,2019-02-05,Active,,493000.0,Full-time
+EMP0302,Ishita Verma,Engineering,QA Engineer,Hyderabad,2019-10-02,Active,,711000.0,Full-time
+EMP0303,Nisha Gupta,Engineering,QA Engineer,Gurugram,2025-06-28,Active,,962000.0,Contract
+EMP0304,Aditya Sharma,Marketing,Marketing Specialist,Pune,2019-04-05,Active,,516000.0,Full-time
+EMP0305,Tara Singh,Operations,Operations Analyst,Chennai,2020-08-12,Active,,646000.0,Contract
+EMP0306,Meera Mehta,Engineering,QA Engineer,,2019-04-15,Active,,868000.0,Full-time
+EMP0307,Neel Khan,Data,Data Scientist,Bengaluru,2020-11-11,Active,,941000.0,Full-time
+EMP0308,Neel Das,Operations,Operations Manager,Bengaluru,2025-08-29,Active,,695000.0,Intern
+EMP0309,Ananya Mehta,Marketing,Marketing Specialist,Gurugram,2022-08-21,Active,,528000.0,Full-time
+EMP0310,Meera Singh,Marketing,SEO Analyst,Gurugram,2023-09-17,Resigned,2028-07-06,684000.0,Full-time
+EMP0311,Dev Verma,Finance,Financial Analyst,Bengaluru,2024-03-27,Active,,756000.0,Intern
+EMP0312,Kunal Khan,Marketing,Marketing Specialist,Bengaluru,2019-07-17,Active,,548000.0,Intern
+EMP0313,Rohan Sharma,Sales,Account Manager,Pune,2024-10-21,Terminated,2026-02-07,654000.0,Full-time
+EMP0314,Ishita Singh,HR,HR Executive,Pune,2022-12-05,Active,,704000.0,Full-time
+EMP0315,Tara Verma,Engineering,QA Engineer,Hyderabad,2023-09-06,Resigned,2025-02-26,1029000.0,Intern
+EMP0316,Diya Gupta,Sales,Account Manager,Bengaluru,2018-08-14,Active,,379000.0,Intern
+EMP0317,Vivaan Mehta,Operations,Operations Manager,Hyderabad,2020-03-08,Active,,722000.0,Full-time
+EMP0318,Vivaan Verma,Operations,Operations Analyst,Pune,2024-05-20,Active,,435000.0,Intern
+EMP0319,Rohan Sharma,Sales,Account Manager,Hyderabad,2020-08-17,Active,,863000.0,Contract
+EMP0320,Arjun Mehta,Sales ,HR Executive,Bengaluru,2022-02-13,Active,,575000.0,Contract
+EMP0321,Reyansh Iyer,Sales,Account Manager,Pune,2019-03-29,Active,,688000.0,Full-time
+EMP0322,Aisha Das,Sales,Account Manager,Pune,2020-03-26,Active,,592000.0,Full-time
+EMP0323,Aditya Iyer,Finance,Accountant,Chennai,2019-10-21,Active,,782000.0,Full-time
+EMP0324,Arjun Patel,Marketing,SEO Analyst,Bengaluru,2019-07-01,Resigned,2023-12-02,606000.0,Contract
+EMP0325,Sana Khan,Finance,Accountant,Chennai,2021-04-30,Active,,793000.0,Intern
+EMP0326,Reyansh Verma,Sales,Sales Executive,Gurugram,2018-01-17,Active,,676000.0,Full-time
+EMP0327,Neel Iyer,Finance,Accountant,Pune,2021-05-28,Resigned,2023-11-24,631000.0,Intern
+EMP0328,Aditya Iyer,Operations,Operations Analyst,Pune,2024-01-15,Active,,646000.0,Intern
+EMP0329,Aarav Gupta,Operations,Operations Analyst,Chennai,2024-11-29,Active,,686000.0,Intern
+EMP0330,Vivaan Gupta,Operations,Operations Manager,Bengaluru,2020-12-05,Active,,537000.0,Full-time
+EMP0331,Aisha Iyer,Operations,Operations Manager,Chennai,2025-01-09,Active,,588000.0,Full-time
+EMP0332,Reyansh Verma,Marketing,Marketing Specialist,Pune,2023-11-17,Active,,843000.0,Contract
+EMP0333,Ira Gupta,Operations,Operations Analyst,Chennai,2022-11-04,Active,,539000.0,Contract
+EMP0334,Rohan Reddy,Sales,Account Manager,Bengaluru,2020-11-26,Resigned,2023-06-26,923000.0,Full-time
+EMP0335,Nisha Das,Finance,Financial Analyst,Gurugram,2024-05-16,Active,,756000.0,Intern
+EMP0336,Rohan Khan,Engineering,QA Engineer,Hyderabad,2024-12-19,Active,,795000.0,Intern
+EMP0337,Kabir Patel,HR,Talent Acquisition Specialist,Hyderabad,2018-10-29,Active,,534000.0,Full-time
+EMP0338,Reyansh Patel,Sales,Sales Executive,Pune,2018-06-30,Active,,358000.0,Intern
+EMP0339,Tara Das,HR,HR Executive,Pune,2019-08-30,Active,,638000.0,Contract
+EMP0340,Diya Verma,Operations,Operations Analyst,Chennai,2019-12-01,Active,,767000.0,Full-time
+EMP0341,Ananya Reddy,Engineering,Software Engineer,Gurugram,2020-09-19,Active,,563000.0,Full-time
+EMP0342,Reyansh Das, Hr ,Talent Acquisition Specialist,Hyderabad,2021-02-13,Active,,500000.0,Intern
+EMP0343,Sana Iyer, Hr ,Software Engineer,Gurugram,2018-07-10,Active,,656000.0,Intern
+EMP0344,Ira Patel,Sales,Account Manager,Hyderabad,2024-04-19,Active,,624000.0,Contract
+EMP0345,Reyansh Khan,Finance,Financial Analyst,Chennai,2020-09-07,Active,,799000.0,Contract
+EMP0346,Ira Gupta,Data,Data Engineer,Hyderabad,2023-06-30,Active,,1156000.0,Contract
+EMP0347,Ishita Das,Marketing,Marketing Specialist,Hyderabad,2021-03-30,Active,,748000.0,Contract
+EMP0348,Arjun Reddy,Data,Data Analyst,Pune,2018-05-08,Active,,1223000.0,Intern
+EMP0349,Rohan Reddy,HR,HR Executive,Chennai,2023-08-28,Active,,523000.0,Contract
+EMP0350,Sana Singh,Data,Data Engineer,Chennai,2022-12-22,Resigned,2023-07-10,710000.0,Full-time
+EMP0351,Ira Singh,,Marketing Specialist,Hyderabad,2022-10-25,Active,,356000.0,Full-time
+EMP0352,Ira Sharma,Finance,Accountant,Bengaluru,2025-02-26,Active,,612000.0,Full-time
+EMP0353,Ira Mehta,Engineering,Engineering Manager,Hyderabad,2019-07-24,Active,,1130000.0,Intern
+EMP0354,Nisha Das,Sales,Sales Executive,Pune,2021-09-08,Active,,517000.0,Intern
+EMP0355,Meera Iyer,HR,Talent Acquisition Specialist,Pune,2023-03-11,Resigned,2026-06-11,455000.0,Contract
+EMP0356,Vivaan Gupta,Engineering,Engineering Manager,Gurugram,2025-06-26,Active,,1026000.0,Contract
+EMP0357,Kabir Verma,Sales,Account Manager,Chennai,2019-09-18,Active,,471000.0,Full-time
+EMP0358,Aisha Iyer,HR,Talent Acquisition Specialist,Hyderabad,2022-08-14,Active,,724000.0,Contract
+EMP0359,Arjun Reddy,engineering,Marketing Specialist,Gurugram,2018-06-04,Active,,589000.0,Full-time
+EMP0360,Meera Gupta,HR,Talent Acquisition Specialist,Bengaluru,2024-12-12,Resigned,2029-11-03,685000.0,Full-time
+EMP0361,Neel Iyer,HR,Talent Acquisition Specialist,Hyderabad,2021-11-10,Active,,499000.0,Full-time
+EMP0362,Ira Verma,Operations,Operations Manager,Hyderabad,2020-02-24,Active,,554000.0,Full-time
+EMP0363,Nisha Mehta,Sales,Account Manager,Gurugram,2018-09-03,Active,,,Full-time
+EMP0364,Dev Khan,Engineering,QA Engineer,Hyderabad,2022-02-09,Resigned,2023-02-22,408000.0,Full-time
+EMP0365,Vivaan Sharma,Marketing,SEO Analyst,Pune,2022-09-02,Active,,475000.0,Contract
+EMP0366,Sana Das,Marketing,SEO Analyst,Bengaluru,2025-09-07,Active,,,Full-time
+EMP0367,Rohan Verma,Sales,Sales Executive,Gurugram,2019-06-22,Active,,828000.0,Contract
+EMP0368,Vivaan Singh,Engineering,QA Engineer,Chennai,2023-03-06,Terminated,2026-11-21,997000.0,Full-time
+EMP0369,Aditya Iyer,HR,Talent Acquisition Specialist,Chennai,2023-01-16,Resigned,2024-12-16,377000.0,Contract
+EMP0370,Neel Singh,Operations,Operations Manager,Bengaluru,2020-07-09,Active,,702000.0,Full-time
+EMP0371,Aisha Verma,Engineering,QA Engineer,Chennai,2024-09-21,Resigned,2027-03-15,892000.0,Contract
+EMP0372,Kabir Singh,Operations,Operations Analyst,Chennai,2019-06-09,Active,,424000.0,Contract
+EMP0373,Vivaan Sharma,Marketing,Marketing Specialist,Hyderabad,2022-03-10,Terminated,2026-06-04,389000.0,Intern
+EMP0374,Dev Khan,HR,Talent Acquisition Specialist,Hyderabad,2018-02-05,Active,,618000.0,Intern
+EMP0375,Arjun Singh,Marketing,Marketing Specialist,Pune,2019-11-16,Active,,639000.0,Full-time
+EMP0376,Ira Verma,Sales,Account Manager,Chennai,2018-01-20,Resigned,2020-07-08,644000.0,Intern
+EMP0377,Ira Mehta,Marketing,SEO Analyst,Gurugram,2024-06-26,Active,,540000.0,Full-time
+EMP0378,Ishita Iyer,HR,Talent Acquisition Specialist,Chennai,2025-01-03,Active,,300000.0,Contract
+EMP0379,Neel Khan,Operations,Operations Analyst,Pune,2019-02-04,Active,,403000.0,Intern
+EMP0380,Vivaan Singh,Operations,Operations Analyst,Gurugram,2025-05-25,Resigned,2029-07-07,723000.0,Full-time
+EMP0381,Ananya Reddy,Marketing,SEO Analyst,Bengaluru,2020-08-29,Active,,634000.0,Intern
+EMP0382,Kabir Sharma,Finance,Financial Analyst,Gurugram,2023-03-22,Resigned,2026-10-03,772000.0,Contract
+EMP0383,Priya Reddy,Sales,Sales Executive,Gurugram,2024-11-23,Active,,603000.0,Intern
+EMP0384,Vivaan Gupta,Operations,Operations Manager,Chennai,2021-03-12,Active,,626000.0,Full-time
+EMP0385,Nisha Das,Marketing,SEO Analyst,Gurugram,2021-01-20,Active,,405000.0,Contract
+EMP0386,Tara Verma,Data,Data Scientist,Chennai,2020-04-13,Active,,931000.0,Contract
+EMP0387,Neel Khan,Finance,Accountant,Hyderabad,2022-12-29,Active,,882000.0,Full-time
+EMP0388,Meera Mehta,HR,Talent Acquisition Specialist,Pune,2025-08-06,Active,,470000.0,Intern
+EMP0389,Nisha Verma,Data,Data Engineer,Gurugram,2023-06-06,Active,,1163000.0,Contract
+EMP0390,Sana Patel,Marketing,SEO Analyst,Chennai,2020-05-03,Active,,612000.0,Intern
+EMP0391,Kunal Verma,Marketing,SEO Analyst,Hyderabad,2018-02-20,Resigned,2021-11-20,417000.0,Contract
+EMP0392,Aditya Verma,Engineering,QA Engineer,Gurugram,2019-07-29,Active,,680000.0,Intern
+EMP0393,Kabir Reddy,HR,Talent Acquisition Specialist,Chennai,2021-02-22,Active,,767000.0,Contract
+EMP0394,Ananya Patel,Marketing,SEO Analyst,Chennai,2024-01-07,Active,,684000.0,Intern
+EMP0395,Meera Sharma,Marketing,Marketing Specialist,Chennai,2024-06-19,Active,,524000.0,Full-time
+EMP0396,Vivaan Patel,Finance,Financial Analyst,Gurugram,2025-03-02,Active,,788000.0,Contract
+EMP0397,Ishita Gupta,Finance,Accountant,Bengaluru,2024-06-10,Active,,915000.0,Intern
+EMP0398,Nisha Khan,Data,Data Scientist,Hyderabad,,Active,,1143000.0,Contract
+EMP0399,Vivaan Patel,HR,Talent Acquisition Specialist,Chennai,2019-11-13,Active,,557000.0,Full-time
+EMP0400,Diya Iyer,Marketing,Marketing Specialist,Hyderabad,2020-04-17,Active,,514000.0,Full-time
+EMP0401,Nisha Gupta,Operations,Operations Manager,Pune,2020-12-13,Active,,715000.0,Full-time
+EMP0402,Ira Singh,Engineering,QA Engineer,Bengaluru,2024-10-27,Active,,977000.0,Contract
+EMP0403,Tara Das,HR,Talent Acquisition Specialist,Gurugram,2025-04-14,Active,,658000.0,Full-time
+EMP0404,Rohan Reddy,Operations,Operations Manager,Bengaluru,2024-04-30,Active,,706000.0,Contract
+EMP0405,Reyansh Mehta,Data,Data Engineer,Hyderabad,2022-05-15,Active,,1169000.0,Full-time
+EMP0406,Sana Singh,Finance,Accountant,Hyderabad,2018-01-05,Active,,617000.0,Full-time
+EMP0407,Priya Das,Marketing,SEO Analyst,Pune,2021-01-31,Active,,773000.0,Full-time
+EMP0408,Diya Gupta,Sales,Sales Executive,Gurugram,2021-05-04,Resigned,2022-12-14,678000.0,Contract
+EMP0409,Rohan Iyer,Data,Data Analyst,Hyderabad,2020-02-13,Active,,828000.0,Contract
+EMP0410,Arjun Mehta,Operations,Operations Manager,Chennai,2020-05-26,Active,,616000.0,Intern
+EMP0411,Rohan Verma,Marketing,Marketing Specialist,Hyderabad,2020-09-18,Resigned,2023-11-19,570000.0,Full-time
+EMP0412,Reyansh Mehta,Finance,Financial Analyst,Hyderabad,2018-02-16,Terminated,2021-05-24,512000.0,Contract
+EMP0413,Ishita Mehta,Finance,Accountant,Pune,2025-05-27,Active,,966000.0,Intern
+EMP0414,Ananya Khan,Data,Data Analyst,Hyderabad,2018-09-26,Active,,1174000.0,Contract
+EMP0415,Priya Das,Finance,Accountant,Gurugram,2019-01-05,Resigned,2022-09-16,1064000.0,Intern
+EMP0416,Meera Singh,Operations,Operations Analyst,Bengaluru,2019-09-28,Active,,562000.0,Intern
+EMP0417,Aditya Singh,Sales,Account Manager,Bengaluru,2021-02-03,Active,,724000.0,Full-time
+EMP0418,Ira Das,Operations,Operations Analyst,Hyderabad,2022-08-21,Active,,541000.0,Full-time
+EMP0419,Ishita Reddy,HR,Talent Acquisition Specialist,Chennai,2022-08-10,Resigned,2027-07-12,,Contract
+EMP0420,Reyansh Sharma,Engineering,Engineering Manager,Gurugram,2019-10-19,Active,,1324000.0,Full-time
+EMP0003,Aarav Patel,Sales,Sales Executive,Hyderabad,2021-02-04,Active,,567000.0,Full-time
+EMP0289,Arjun Singh,Marketing,Marketing Specialist,Hyderabad,2022-09-01,Terminated,2024-10-12,531000.0,Intern
+EMP0139,Nisha Khan,HR,Talent Acquisition Specialist,Pune,2025-08-22,Active,,395000.0,Full-time
+EMP0111,Aditya Sharma,HR,HR Executive,Bengaluru,2018-07-20,Active,,449000.0,Full-time
+EMP0189,Diya Gupta,Sales,Sales Executive,,2022-02-04,Active,,683000.0,Intern
+EMP0190,Neel Reddy,Operations,Operations Manager,Gurugram,2021-02-10,Active,,651000.0,Intern

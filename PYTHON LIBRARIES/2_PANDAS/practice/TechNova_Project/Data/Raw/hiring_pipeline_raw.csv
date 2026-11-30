@@ -1,0 +1,509 @@
+application_id,candidate_id,department,application_date,current_stage,source,days_in_process
+APP00001,CAND00001,Sales,2025-10-11,Screening,Job Portal,4.0
+APP00002,CAND00002,Data,2025-10-27,Hired,Campus,4.0
+APP00003,CAND00003,Data,2025-08-12,Hired,Campus,20.0
+APP00004,CAND00004,Operations,2025-09-04,Applied,Job Portal,35.0
+APP00005,CAND00005,Operations,2025-08-09,Hired,Referral,11.0
+APP00006,CAND00006,Sales,2025-09-25,Offer,Job Portal,30.0
+APP00007,CAND00007,HR,2025-09-06,Offer,Campus,18.0
+APP00008,CAND00008,HR,2025-09-05,Manager Interview,Referral,
+APP00009,CAND00009,Data,2025-10-25,Applied,Referral,6.0
+APP00010,CAND00010,Marketing,2025-10-07,Screening,LinkedIn,38.0
+APP00011,CAND00011,Operations,2025-10-02,Rejected,Referral,9.0
+APP00012,CAND00012,Engineering,2025-10-31,Rejected,Job Portal,13.0
+APP00013,CAND00013,Marketing,2025-09-08,Technical Interview,Campus,10.0
+APP00014,CAND00014,Data,2025-08-30,Screening,LinkedIn,11.0
+APP00015,CAND00015,Data,2025-10-21,Hired,Company Website,44.0
+APP00016,CAND00016,HR,2025-10-01,Offer,LinkedIn,29.0
+APP00017,CAND00017,Operations,2025-08-10,Screening,Campus,6.0
+APP00018,CAND00018,Operations,2025-10-15,Rejected,Job Portal,20.0
+APP00019,CAND00019,HR,2025-09-18,Rejected,Company Website,10.0
+APP00020,CAND00020,Data,2025-10-19,Screening,Campus,1.0
+APP00021,CAND00021,HR,2025-09-03,Rejected,Referral,16.0
+APP00022,CAND00022,Marketing,2025-09-06,Applied,Referral,17.0
+APP00023,CAND00023,Marketing,2025-10-20,Offer,Company Website,10.0
+APP00024,CAND00024,Marketing,2025-10-17,Screening,Job Portal,40.0
+APP00025,CAND00025,Marketing,2025-09-18,Technical Interview,Company Website,39.0
+APP00026,CAND00026,Sales,2025-09-17,Applied,LinkedIn,23.0
+APP00027,CAND00027,data,2025-09-04,Screening,Campus,6.0
+APP00028,CAND00028,Data,2025-08-28,Applied,Campus,40.0
+APP00029,CAND00029,Sales,2025-08-18,Applied,Referral,38.0
+APP00030,CAND00030,Marketing,2025-09-21,Screening,Company Website,24.0
+APP00031,CAND00031,HR,2025-09-30,Hired,Company Website,13.0
+APP00032,CAND00032,Operations,2025-10-06,Rejected,Referral,36.0
+APP00033,CAND00033,Engineering,2025-08-13,Applied,Company Website,15.0
+APP00034,CAND00034,Marketing,2025-09-01,Hired,Company Website,18.0
+APP00035,CAND00035,Operations,2025-08-10,Applied,Campus,9.0
+APP00036,CAND00036,Operations,2025-08-03,Technical Interview,LinkedIn,29.0
+APP00037,CAND00037,HR,2025-08-15,Hired,Job Portal,9.0
+APP00038,CAND00038,Marketing,2025-08-31,Applied,Referral,
+APP00039,CAND00039,HR,2025-10-08,Technical Interview,Company Website,21.0
+APP00040,CAND00040,Data,2025-08-03,Hired,Job Portal,44.0
+APP00041,CAND00041,Operations,2025-10-30,Hired,Job Portal,11.0
+APP00042,CAND00042,Finance,2025-10-11,Technical Interview,Company Website,15.0
+APP00043,CAND00043,Finance,2025-08-13,Offer,Campus,8.0
+APP00044,CAND00044,Operations,2025-09-09,Technical Interview,Company Website,4.0
+APP00045,CAND00045,Finance,2025-08-09,Offer,Company Website,34.0
+APP00046,CAND00046,Sales,2025-10-04,Technical Interview,Referral,26.0
+APP00047,CAND00047,Data,2025-09-03,Screening,LinkedIn,28.0
+APP00048,CAND00048,Finance,2025-10-18,Offer,Job Portal,23.0
+APP00049,CAND00049,Operations,2025-08-15,Rejected,Campus,17.0
+APP00050,CAND00050,Engineering,2025-10-26,Screening,Campus,11.0
+APP00051,CAND00051,HR,2025-09-18,Rejected,Campus,21.0
+APP00052,CAND00052,Data,2025-08-31,Hired,Campus,20.0
+APP00053,CAND00053,Engineering,2025-08-28,Manager Interview,Company Website,22.0
+APP00054,CAND00054,HR,2025-08-21,Hired,LinkedIn,39.0
+APP00055,CAND00055,Data,2025-09-07,Technical Interview,Referral,18.0
+APP00056,CAND00056,Data,2025-08-24,Hired,LinkedIn,30.0
+APP00057,CAND00057,Operations,2025-09-11,Hired,Referral,38.0
+APP00058,CAND00058,Sales,2025-10-19,Applied,Referral,39.0
+APP00059,CAND00059,Data,2025-10-29,Screening,LinkedIn,
+APP00060,CAND00060,HR,2025-08-02,Technical Interview,LinkedIn,4.0
+APP00061,CAND00061,Finance,2025-10-11,Applied,LinkedIn,41.0
+APP00062,CAND00062,Sales,2025-10-10,Manager Interview,Job Portal,5.0
+APP00063,CAND00063,Data,2025-10-11,Manager Interview,Job Portal,14.0
+APP00064,CAND00064,Sales,2025-09-25,Technical Interview,Campus,2.0
+APP00065,CAND00065,Sales,2025-08-23,Applied,Job Portal,3.0
+APP00066,CAND00066,Operations,2025-08-18,Rejected,Campus,18.0
+APP00067,CAND00067,Finance,2025-10-27,Rejected,Company Website,13.0
+APP00068,CAND00068,Data,2025-09-16,Manager Interview,LinkedIn,44.0
+APP00069,CAND00069,Operations,2025-08-10,Rejected,LinkedIn,42.0
+APP00070,CAND00070,,2025-08-07,Applied,Referral,19.0
+APP00071,CAND00071,HR,2025-10-11,Applied,LinkedIn,19.0
+APP00072,CAND00072,HR,2025-09-16,Screening,Job Portal,39.0
+APP00073,CAND00073,Data,2025-08-22,Hired,LinkedIn,20.0
+APP00074,CAND00074,Marketing,2025-09-11,Applied,Referral,13.0
+APP00075,CAND00075,Marketing,2025-10-17,Offer,Job Portal,40.0
+APP00076,CAND00076,Finance,2025-10-03,Applied,Job Portal,39.0
+APP00077,CAND00077,Finance,2025-09-21,Screening,Campus,1.0
+APP00078,CAND00078,Sales,2025-10-16,Screening,LinkedIn,33.0
+APP00079,CAND00079,Engineering,2025-08-24,Technical Interview,Company Website,17.0
+APP00080,CAND00080,Data,2025-10-12,Manager Interview,Campus,43.0
+APP00081,CAND00081,Finance,2025-08-25,Hired,Campus,17.0
+APP00082,CAND00082,HR,2025-08-03,Hired,Referral,28.0
+APP00083,CAND00083,HR,2025-10-24,Screening,LinkedIn,40.0
+APP00084,CAND00084,Engineering,2025-10-19,Manager Interview,Campus,31.0
+APP00085,CAND00085,Marketing,2025-10-04,Rejected,Job Portal,18.0
+APP00086,CAND00086,Data,2025-10-28,Applied,Referral,26.0
+APP00087,CAND00087,Engineering,2025-09-03,Manager Interview,LinkedIn,5.0
+APP00088,CAND00088,HR,2025-08-06,Rejected,Campus,28.0
+APP00089,CAND00089,Sales,2025-10-30,Screening,LinkedIn,22.0
+APP00090,CAND00090,Engineering,2025-08-11,Screening,Company Website,20.0
+APP00091,CAND00091,Finance,2025-10-28,Technical Interview,LinkedIn,17.0
+APP00092,CAND00092,Sales,2025-09-09,Rejected,LinkedIn,24.0
+APP00093,CAND00093,HR,2025-08-07,Rejected,Job Portal,4.0
+APP00094,CAND00094,Sales,2025-10-30,Manager Interview,Referral,41.0
+APP00095,CAND00095,Engineering,2025-08-25,Hired,Campus,43.0
+APP00096,CAND00096,Sales,2025-09-09,Screening,Referral,22.0
+APP00097,CAND00097,Sales,2025-10-22,Technical Interview,Company Website,43.0
+APP00098,CAND00098,Sales,2025-08-18,Applied,Referral,39.0
+APP00099,CAND00099,Sales,2025-08-13,Manager Interview,Referral,14.0
+APP00100,CAND00100,Data,2025-09-07,Rejected,Referral,5.0
+APP00101,CAND00101,Marketing,2025-09-09,Applied,Company Website,43.0
+APP00102,CAND00102,Operations,2025-08-07,Hired,LinkedIn,4.0
+APP00103,CAND00103,Engineering,2025-09-03,Hired,Referral,8.0
+APP00104,CAND00104,Operations,2025-08-05,Offer,Job Portal,20.0
+APP00105,CAND00105,Operations,2025-09-03,Offer,Company Website,20.0
+APP00106,CAND00106,Marketing,2025-10-09,Applied,Job Portal,30.0
+APP00107,CAND00107,Operations,2025-10-02,Offer,Job Portal,14.0
+APP00108,CAND00108,Marketing,2025-10-29,Hired,Job Portal,21.0
+APP00109,CAND00109,Marketing,2025-08-29,Screening,Job Portal,37.0
+APP00110,CAND00110,HR,2025-09-03,Applied,Job Portal,26.0
+APP00111,CAND00111,Operations,2025-09-07,Hired,LinkedIn,18.0
+APP00112,CAND00112,Marketing,2025-09-02,Offer,Campus,19.0
+APP00113,CAND00113,Operations,2025-10-12,Offer,Campus,19.0
+APP00114,CAND00114,Data,2025-09-18,Applied,Job Portal,6.0
+APP00115,CAND00115,Data,2025-10-30,Screening,Company Website,30.0
+APP00116,CAND00116,Operations,2025-10-25,Screening,Company Website,40.0
+APP00117,CAND00117,Engineering,2025-08-22,Manager Interview,LinkedIn,7.0
+APP00118,CAND00118,Finance,2025-08-27,Manager Interview,Company Website,5.0
+APP00119,CAND00119,Operations,2025-10-11,Hired,Company Website,6.0
+APP00120,CAND00120,Operations,2025-09-26,Offer,Referral,33.0
+APP00121,CAND00121,HR,2025-08-30,Hired,LinkedIn,9.0
+APP00122,CAND00122,Engineering,2025-09-30,Manager Interview,Campus,26.0
+APP00123,CAND00123,Sales,2025-08-01,Offer,Referral,12.0
+APP00124,CAND00124,Operations,2025-08-24,Technical Interview,Campus,24.0
+APP00125,CAND00125,Sales,2025-09-15,Rejected,LinkedIn,32.0
+APP00126,CAND00126,Operations,2025-08-28,Hired,Campus,8.0
+APP00127,CAND00127,Marketing,2025-09-13,Offer,Job Portal,
+APP00128,CAND00128,Engineering,2025-10-30,Manager Interview,Company Website,17.0
+APP00129,CAND00129,Data,2025-10-31,Offer,Campus,42.0
+APP00130,CAND00130,Marketing,2025-08-28,Rejected,LinkedIn,11.0
+APP00131,CAND00131,Engineering,2025-08-31,Offer,LinkedIn,42.0
+APP00132,CAND00132,Operations,2025-10-12,Technical Interview,Campus,30.0
+APP00133,CAND00133,HR,2025-09-29,Manager Interview,Referral,2.0
+APP00134,CAND00134,Sales,2025-10-19,Hired,Job Portal,28.0
+APP00135,CAND00135,Marketing,2025-09-21,Offer,Job Portal,21.0
+APP00136,CAND00136,Engineering,2025-08-07,Screening,Referral,
+APP00137,CAND00137,Sales,2025-08-08,Screening,Campus,36.0
+APP00138,CAND00138,Marketing,2025-09-07,Hired,Job Portal,17.0
+APP00139,CAND00139,Engineering,2025-09-08,Manager Interview,Referral,6.0
+APP00140,CAND00140,Finance,2025-10-22,Screening,LinkedIn,31.0
+APP00141,CAND00141,Finance,2025-09-18,Manager Interview,Referral,4.0
+APP00142,CAND00142,HR,2025-08-25,Applied,Referral,36.0
+APP00143,CAND00143,Operations,2025-09-01,Rejected,Referral,41.0
+APP00144,CAND00144,HR,2025-08-06,Technical Interview,Job Portal,12.0
+APP00145,CAND00145,Operations,2025-08-03,Hired,LinkedIn,17.0
+APP00146,CAND00146,Operations,2025-10-26,Screening,Company Website,43.0
+APP00147,CAND00147,HR,2025-10-29,Hired,Job Portal,14.0
+APP00148,CAND00148,Operations,2025-10-12,Rejected,Referral,24.0
+APP00149,CAND00149,HR,2025-09-20,Hired,Job Portal,4.0
+APP00150,CAND00150,Marketing,2025-09-02,Hired,LinkedIn,40.0
+APP00151,CAND00151,Data,2025-09-27,Manager Interview,Company Website,19.0
+APP00152,CAND00152,Operations,2025-08-08,Manager Interview,Job Portal,11.0
+APP00153,CAND00153,Operations,2025-08-21,Offer,Referral,6.0
+APP00154,CAND00154,Operations,2025-08-17,Applied,Campus,2.0
+APP00155,CAND00155,Operations,2025-10-11,Screening,LinkedIn,32.0
+APP00156,CAND00156,HR,2025-10-06,Hired,Campus,44.0
+APP00157,CAND00157,Sales,2025-10-16,Screening,Campus,23.0
+APP00158,CAND00158,Marketing,2025-08-13,Applied,Company Website,24.0
+APP00159,CAND00159, hr ,2025-10-13,Rejected,Company Website,29.0
+APP00160,CAND00160,Operations,2025-10-31,Applied,Company Website,36.0
+APP00161,CAND00161,Engineering,2025-08-16,Manager Interview,LinkedIn,1.0
+APP00162,CAND00162,HR,2025-10-11,Hired,Company Website,2.0
+APP00163,CAND00163,HR,2025-09-13,Technical Interview,Job Portal,
+APP00164,CAND00164,Marketing,2025-09-06,Manager Interview,LinkedIn,43.0
+APP00165,CAND00165,Finance,2025-10-22,Applied,Company Website,27.0
+APP00166,CAND00166,HR,2025-08-10,Manager Interview,Campus,36.0
+APP00167,CAND00167,Sales,2025-10-24,Screening,Job Portal,8.0
+APP00168,CAND00168,Marketing,2025-10-13,Offer,Referral,5.0
+APP00169,CAND00169,HR,2025-08-06,Screening,Referral,27.0
+APP00170,CAND00170,Finance,2025-09-17,Rejected,LinkedIn,10.0
+APP00171,CAND00171,ENGINEERING,2025-10-09,Applied,Job Portal,4.0
+APP00172,CAND00172,Engineering,2025-09-13,Screening,Campus,17.0
+APP00173,CAND00173,Operations,2025-10-10,Screening,Company Website,32.0
+APP00174,CAND00174,Finance,2025-08-14,Screening,Company Website,29.0
+APP00175,CAND00175,HR,2025-10-14,Hired,Job Portal,32.0
+APP00176,CAND00176,Marketing,2025-08-04,Applied,LinkedIn,14.0
+APP00177,CAND00177,Sales,2025-09-24,Screening,Company Website,35.0
+APP00178,CAND00178,Marketing,2025-10-12,Rejected,LinkedIn,31.0
+APP00179,CAND00179,Data,2025-09-30,Technical Interview,Campus,25.0
+APP00180,CAND00180,Operations,2025-10-15,Technical Interview,Referral,26.0
+APP00181,CAND00181,Sales,2025-08-25,Manager Interview,Referral,31.0
+APP00182,CAND00182,Sales,2025-08-11,Technical Interview,Company Website,2.0
+APP00183,CAND00183, hr ,2025-10-12,Technical Interview,Campus,8.0
+APP00184,CAND00184,Operations,2025-09-25,Offer,Job Portal,17.0
+APP00185,CAND00185,Marketing,2025-10-22,Applied,LinkedIn,9.0
+APP00186,CAND00186,Marketing,2025-08-15,Hired,Referral,29.0
+APP00187,CAND00187,Marketing,2025-09-19,Hired,Campus,12.0
+APP00188,CAND00188,Marketing,2025-08-01,Technical Interview,Referral,3.0
+APP00189,CAND00189,Finance,2025-08-28,Applied,Job Portal,29.0
+APP00190,CAND00190,Engineering,2025-09-06,Technical Interview,Referral,34.0
+APP00191,CAND00191,Finance,2025-09-13,Technical Interview,Referral,35.0
+APP00192,CAND00192,HR,2025-08-12,Hired,Referral,12.0
+APP00193,CAND00193,data,2025-10-07,Screening,Campus,14.0
+APP00194,CAND00194,Operations,2025-08-11,Screening,LinkedIn,42.0
+APP00195,CAND00195,Operations,2025-09-13,Rejected,Campus,42.0
+APP00196,CAND00196,Sales,2025-08-02,Hired,Referral,17.0
+APP00197,CAND00197,Finance,2025-09-09,Screening,LinkedIn,20.0
+APP00198,CAND00198,Finance,2025-09-19,Manager Interview,Referral,20.0
+APP00199,CAND00199,HR,2025-09-23,Manager Interview,Job Portal,13.0
+APP00200,CAND00200,Sales,2025-08-12,Hired,LinkedIn,27.0
+APP00201,CAND00201,Marketing,2025-08-23,Hired,Campus,5.0
+APP00202,CAND00202,Operations,2025-09-12,Screening,Referral,
+APP00203,CAND00203,Finance,2025-08-08,Hired,Company Website,4.0
+APP00204,CAND00204,Finance,2025-08-15,Offer,Job Portal,16.0
+APP00205,CAND00205,Finance,2025-09-09,Technical Interview,Campus,1.0
+APP00206,CAND00206,HR,2025-08-31,Rejected,Company Website,17.0
+APP00207,CAND00207,Operations,2025-10-01,Hired,Campus,28.0
+APP00208,CAND00208,Data,2025-08-18,Technical Interview,LinkedIn,44.0
+APP00209,CAND00209,Sales,2025-09-14,Screening,Referral,9.0
+APP00210,CAND00210,Finance,2025-08-26,Rejected,Campus,28.0
+APP00211,CAND00211,Operations,2025-08-01,Screening,Referral,4.0
+APP00212,CAND00212,Finance,2025-10-25,Applied,Company Website,6.0
+APP00213,CAND00213,HR,2025-08-03,Screening,Referral,27.0
+APP00214,CAND00214,Sales,2025-10-09,Rejected,Referral,27.0
+APP00215,CAND00215,HR,2025-10-20,Technical Interview,Campus,35.0
+APP00216,CAND00216,HR,2025-10-24,Manager Interview,LinkedIn,18.0
+APP00217,CAND00217,Sales,2025-09-02,Applied,Campus,10.0
+APP00218,CAND00218,Marketing,2025-10-23,Offer,LinkedIn,12.0
+APP00219,CAND00219,Sales,2025-09-17,Screening,Campus,32.0
+APP00220,CAND00220,Engineering,2025-09-18,Rejected,Job Portal,23.0
+APP00221,CAND00221,Marketing,2025-09-18,Technical Interview,Job Portal,21.0
+APP00222,CAND00222,Engineering,2025-08-27,Rejected,Company Website,16.0
+APP00223,CAND00223,Data,2025-09-06,Screening,Referral,18.0
+APP00224,CAND00224,Sales,2025-09-22,Offer,Job Portal,6.0
+APP00225,CAND00225,Data,2025-08-18,Technical Interview,Company Website,38.0
+APP00226,CAND00226,Operations,2025-10-06,Applied,Job Portal,19.0
+APP00227,CAND00227,HR,2025-09-02,Hired,Company Website,11.0
+APP00228,CAND00228,HR,2025-08-03,Hired,LinkedIn,37.0
+APP00229,CAND00229,Engineering,2025-09-21,Manager Interview,Referral,43.0
+APP00230,CAND00230,,2025-10-21,Rejected,Company Website,41.0
+APP00231,CAND00231,Marketing,2025-08-28,Rejected,Company Website,39.0
+APP00232,CAND00232,Sales,2025-09-05,Rejected,LinkedIn,4.0
+APP00233,CAND00233,Data,2025-08-16,Offer,Job Portal,21.0
+APP00234,CAND00234,Finance,2025-08-27,Manager Interview,Job Portal,15.0
+APP00235,CAND00235,Sales,2025-09-21,Manager Interview,Job Portal,17.0
+APP00236,CAND00236,Engineering,2025-08-04,Applied,Campus,42.0
+APP00237,CAND00237,Data,2025-09-11,Hired,Referral,22.0
+APP00238,CAND00238,Engineering,2025-10-26,Technical Interview,Campus,18.0
+APP00239,CAND00239,Data,2025-09-07,Applied,LinkedIn,11.0
+APP00240,CAND00240,Finance,2025-10-07,Hired,Company Website,2.0
+APP00241,CAND00241,Data,2025-10-06,Hired,Referral,29.0
+APP00242,CAND00242,HR,2025-09-19,Screening,LinkedIn,26.0
+APP00243,CAND00243,Sales,2025-09-15,Offer,Campus,43.0
+APP00244,CAND00244,HR,2025-08-05,Screening,LinkedIn,4.0
+APP00245,CAND00245,Operations,2025-08-25,Applied,Referral,43.0
+APP00246,CAND00246,HR,2025-09-24,Manager Interview,Campus,15.0
+APP00247,CAND00247,Marketing,2025-10-04,Offer,Referral,21.0
+APP00248,CAND00248,Sales,2025-10-07,Hired,Company Website,18.0
+APP00249,CAND00249,HR,2025-10-21,Manager Interview,Referral,40.0
+APP00250,CAND00250,Operations,2025-10-04,Screening,Company Website,8.0
+APP00251,CAND00251,Operations,2025-10-01,Manager Interview,LinkedIn,11.0
+APP00252,CAND00252,Data,2025-08-10,Screening,Company Website,5.0
+APP00253,CAND00253,Data,2025-08-12,Hired,LinkedIn,1.0
+APP00254,CAND00254,Marketing,2025-09-19,Offer,Company Website,31.0
+APP00255,CAND00255,Engineering,2025-10-01,Technical Interview,LinkedIn,27.0
+APP00256,CAND00256,Sales,2025-09-13,Hired,Referral,20.0
+APP00257,CAND00257,Operations,2025-09-04,Offer,Campus,8.0
+APP00258,CAND00258,Engineering,2025-08-14,Offer,LinkedIn,15.0
+APP00259,CAND00259,Finance,2025-10-11,Applied,LinkedIn,43.0
+APP00260,CAND00260,Engineering,2025-09-16,Hired,LinkedIn,1.0
+APP00261,CAND00261,Sales,2025-09-05,Manager Interview,Job Portal,38.0
+APP00262,CAND00262,Engineering,2025-10-24,Offer,Referral,30.0
+APP00263,CAND00263,Sales,2025-08-07,Hired,Company Website,43.0
+APP00264,CAND00264,Data,2025-09-15,Hired,LinkedIn,6.0
+APP00265,CAND00265,HR,2025-10-11,Manager Interview,LinkedIn,30.0
+APP00266,CAND00266,Finance,2025-09-25,Offer,Referral,39.0
+APP00267,CAND00267,Marketing,2025-10-25,Offer,Company Website,15.0
+APP00268,CAND00268,Sales,2025-10-04,Rejected,LinkedIn,13.0
+APP00269,CAND00269,Marketing,2025-09-18,Hired,Campus,1.0
+APP00270,CAND00270,Engineering,2025-10-03,Technical Interview,LinkedIn,31.0
+APP00271,CAND00271,Operations,2025-10-24,Applied,Job Portal,9.0
+APP00272,CAND00272,Data,2025-09-29,Offer,Company Website,43.0
+APP00273,CAND00273,Operations,2025-09-25,Technical Interview,Campus,4.0
+APP00274,CAND00274,Data,2025-08-10,Technical Interview,Job Portal,14.0
+APP00275,CAND00275,HR,2025-10-28,Screening,LinkedIn,12.0
+APP00276,CAND00276,Marketing,2025-10-31,Manager Interview,Company Website,43.0
+APP00277,CAND00277,Finance,2025-09-22,Manager Interview,Referral,9.0
+APP00278,CAND00278,Data,2025-10-03,Applied,LinkedIn,32.0
+APP00279,CAND00279,Finance,2025-08-14,Applied,LinkedIn,39.0
+APP00280,CAND00280,Operations,2025-10-13,Offer,Job Portal,10.0
+APP00281,CAND00281,Data,2025-08-01,Applied,Campus,20.0
+APP00282,CAND00282,ENGINEERING,2025-08-18,Hired,LinkedIn,41.0
+APP00283,CAND00283,HR,2025-09-30,Hired,Company Website,35.0
+APP00284,CAND00284,Sales,2025-10-11,Technical Interview,Referral,12.0
+APP00285,CAND00285,Sales,2025-09-03,Applied,LinkedIn,34.0
+APP00286,CAND00286,Operations,2025-09-02,Screening,LinkedIn,21.0
+APP00287,CAND00287,Operations,2025-08-22,Technical Interview,Referral,5.0
+APP00288,CAND00288,Operations,2025-08-24,Hired,Referral,23.0
+APP00289,CAND00289,Sales,2025-10-01,Hired,LinkedIn,26.0
+APP00290,CAND00290,Engineering,2025-09-19,Rejected,LinkedIn,14.0
+APP00291,CAND00291,Engineering,2025-08-29,Rejected,Company Website,43.0
+APP00292,CAND00292,Finance,2025-08-11,Hired,Company Website,24.0
+APP00293,CAND00293,HR,2025-09-23,Technical Interview,Job Portal,8.0
+APP00294,CAND00294,Marketing,2025-08-05,Technical Interview,LinkedIn,25.0
+APP00295,CAND00295,HR,2025-09-06,Rejected,Referral,37.0
+APP00296,CAND00296,Data,2025-10-29,Applied,Job Portal,32.0
+APP00297,CAND00297,Sales,2025-08-17,Manager Interview,Referral,1.0
+APP00298,CAND00298,Operations,2025-09-14,Manager Interview,Job Portal,2.0
+APP00299,CAND00299,Operations,2025-09-13,Manager Interview,Company Website,7.0
+APP00300,CAND00300,Engineering,2025-10-09,Screening,LinkedIn,39.0
+APP00301,CAND00301,Operations,2025-08-25,Screening,LinkedIn,9.0
+APP00302,CAND00302,Sales,2025-09-21,Offer,Job Portal,21.0
+APP00303,CAND00303,Operations,2025-08-23,Offer,Job Portal,29.0
+APP00304,CAND00304,Data,2025-08-12,Offer,Job Portal,40.0
+APP00305,CAND00305,Operations,2025-08-15,Technical Interview,Campus,22.0
+APP00306,CAND00306,Engineering,2025-08-26,Rejected,Company Website,42.0
+APP00307,CAND00307,Sales,2025-09-10,Manager Interview,LinkedIn,4.0
+APP00308,CAND00308,Sales,2025-10-10,Manager Interview,LinkedIn,39.0
+APP00309,CAND00309,Engineering,2025-08-24,Technical Interview,Referral,5.0
+APP00310,CAND00310,Engineering,2025-10-21,Hired,Campus,28.0
+APP00311,CAND00311,Operations,2025-09-14,Hired,Campus,35.0
+APP00312,CAND00312,Finance,2025-09-14,Offer,Company Website,17.0
+APP00313,CAND00313,Finance,2025-09-30,Rejected,Referral,19.0
+APP00314,CAND00314,Marketing,2025-09-12,Offer,Campus,25.0
+APP00315,CAND00315,Engineering,2025-08-04,Manager Interview,Company Website,33.0
+APP00316,CAND00316,Sales,2025-09-03,Technical Interview,Job Portal,31.0
+APP00317,CAND00317,Data,2025-10-30,Rejected,Campus,31.0
+APP00318,CAND00318,Marketing,2025-09-16,Applied,LinkedIn,25.0
+APP00319,CAND00319,Finance,2025-10-28,Screening,Campus,20.0
+APP00320,CAND00320,Operations,2025-09-24,Manager Interview,Job Portal,43.0
+APP00321,CAND00321,Operations,2025-10-26,Screening,LinkedIn,11.0
+APP00322,CAND00322,Operations,2025-10-07,Manager Interview,Referral,3.0
+APP00323,CAND00323,Data,2025-08-03,Technical Interview,Referral,33.0
+APP00324,CAND00324,Engineering,2025-08-05,Offer,Company Website,37.0
+APP00325,CAND00325,Marketing,2025-08-23,Hired,Job Portal,3.0
+APP00326,CAND00326,Sales,2025-08-13,Rejected,Company Website,32.0
+APP00327,CAND00327,Engineering,2025-08-09,Manager Interview,Job Portal,5.0
+APP00328,CAND00328,Operations,2025-09-07,Offer,Job Portal,32.0
+APP00329,CAND00329,Engineering,2025-10-02,Rejected,Job Portal,23.0
+APP00330,CAND00330,Sales,2025-08-12,Technical Interview,LinkedIn,21.0
+APP00331,CAND00331,Sales,2025-09-05,Hired,LinkedIn,27.0
+APP00332,CAND00332,Engineering,2025-09-17,Manager Interview,Job Portal,24.0
+APP00333,CAND00333,Engineering,2025-10-23,Offer,Campus,41.0
+APP00334,CAND00334,Engineering,2025-08-14,Rejected,LinkedIn,13.0
+APP00335,CAND00335,Operations,2025-08-15,Offer,Campus,10.0
+APP00336,CAND00336,Finance,2025-10-10,Technical Interview,Campus,15.0
+APP00337,CAND00337,Marketing,2025-08-06,Screening,Job Portal,35.0
+APP00338,CAND00338,HR,2025-08-19,Technical Interview,LinkedIn,12.0
+APP00339,CAND00339,Operations,2025-09-22,Screening,Job Portal,
+APP00340,CAND00340,HR,2025-08-12,Offer,Campus,24.0
+APP00341,CAND00341,Marketing,2025-09-04,Manager Interview,Referral,
+APP00342,CAND00342,Finance,2025-10-05,Manager Interview,LinkedIn,
+APP00343,CAND00343,Engineering,2025-10-31,Rejected,Company Website,13.0
+APP00344,CAND00344,Engineering,2025-09-14,Technical Interview,Referral,16.0
+APP00345,CAND00345,Operations,2025-09-04,Hired,Referral,14.0
+APP00346,CAND00346,Marketing,2025-08-14,Offer,Referral,1.0
+APP00347,CAND00347,Finance,2025-08-11,Applied,LinkedIn,10.0
+APP00348,CAND00348,Data,2025-09-09,Manager Interview,Company Website,14.0
+APP00349,CAND00349,Operations,2025-10-02,Hired,Job Portal,38.0
+APP00350,CAND00350,Engineering,2025-08-29,Technical Interview,Campus,8.0
+APP00351,CAND00351,ENGINEERING,2025-09-30,Screening,LinkedIn,3.0
+APP00352,CAND00352,Operations,2025-08-09,Manager Interview,Company Website,13.0
+APP00353,CAND00353,Sales,2025-08-06,Rejected,Company Website,36.0
+APP00354,CAND00354,Finance,2025-10-08,Technical Interview,LinkedIn,6.0
+APP00355,CAND00355,Operations,2025-08-15,Manager Interview,LinkedIn,31.0
+APP00356,CAND00356,Finance,2025-09-05,Rejected,Campus,33.0
+APP00357,CAND00357, hr ,2025-08-07,Rejected,Job Portal,19.0
+APP00358,CAND00358,Sales,2025-09-24,Hired,Campus,2.0
+APP00359,CAND00359,Marketing,2025-09-26,Screening,Job Portal,36.0
+APP00360,CAND00360,Engineering,2025-09-04,Offer,LinkedIn,37.0
+APP00361,CAND00361,Marketing,2025-09-05,Manager Interview,Campus,5.0
+APP00362,CAND00362,Sales,2025-10-29,Offer,Company Website,
+APP00363,CAND00363,Finance,2025-09-22,Offer,Company Website,25.0
+APP00364,CAND00364,Finance,2025-09-14,Rejected,Company Website,25.0
+APP00365,CAND00365,Engineering,2025-10-15,Manager Interview,Campus,38.0
+APP00366,CAND00366,Marketing,2025-10-09,Technical Interview,Campus,7.0
+APP00367,CAND00367,Sales,2025-08-08,Manager Interview,Campus,30.0
+APP00368,CAND00368,Finance,2025-10-23,Rejected,Company Website,41.0
+APP00369,CAND00369,HR,2025-10-16,Manager Interview,Referral,16.0
+APP00370,CAND00370,HR,2025-08-24,Manager Interview,Company Website,17.0
+APP00371,CAND00371,Data,2025-10-16,Manager Interview,Campus,36.0
+APP00372,CAND00372,Finance,2025-10-23,Hired,Campus,12.0
+APP00373,CAND00373,HR,2025-08-21,Rejected,Campus,38.0
+APP00374,CAND00374,Operations,2025-09-06,Technical Interview,Campus,21.0
+APP00375,CAND00375,Finance,2025-08-21,Screening,Company Website,35.0
+APP00376,CAND00376,Data,2025-10-09,Offer,Referral,5.0
+APP00377,CAND00377,Finance,2025-08-29,Technical Interview,Company Website,21.0
+APP00378,CAND00378,Finance,2025-10-06,Hired,Company Website,12.0
+APP00379,CAND00379,Marketing,2025-09-16,Offer,Referral,11.0
+APP00380,CAND00380,Finance,2025-08-13,Applied,Referral,13.0
+APP00381,CAND00381,Marketing,2025-09-11,Manager Interview,Campus,14.0
+APP00382,CAND00382,Marketing,2025-09-24,Hired,Job Portal,15.0
+APP00383,CAND00383,Finance,2025-08-25,Hired,Campus,40.0
+APP00384,CAND00384,HR,2025-08-22,Rejected,Job Portal,16.0
+APP00385,CAND00385,Operations,2025-10-12,Applied,Campus,13.0
+APP00386,CAND00386,Engineering,2025-10-12,Applied,Job Portal,19.0
+APP00387,CAND00387,Data,2025-08-19,Applied,LinkedIn,12.0
+APP00388,CAND00388,Data,2025-08-10,Technical Interview,Company Website,13.0
+APP00389,CAND00389,HR,2025-08-04,Hired,Referral,1.0
+APP00390,CAND00390,Data,2025-10-18,Rejected,LinkedIn,2.0
+APP00391,CAND00391,Finance,2025-10-11,Rejected,Referral,1.0
+APP00392,CAND00392,Data,2025-09-25,Rejected,Campus,29.0
+APP00393,CAND00393,Engineering,2025-09-30,Technical Interview,Job Portal,23.0
+APP00394,CAND00394,Engineering,2025-09-18,Offer,Campus,39.0
+APP00395,CAND00395,Operations,2025-09-16,Screening,Campus,41.0
+APP00396,CAND00396,Sales,2025-08-17,Screening,Campus,13.0
+APP00397,CAND00397,Operations,2025-10-02,Rejected,Referral,15.0
+APP00398,CAND00398,Finance,2025-09-22,Hired,LinkedIn,8.0
+APP00399,CAND00399,Sales,2025-09-01,Manager Interview,Job Portal,7.0
+APP00400,CAND00400,Operations,2025-09-17,Hired,Referral,13.0
+APP00401,CAND00401,Marketing,2025-10-18,Applied,LinkedIn,18.0
+APP00402,CAND00402,,2025-09-15,Technical Interview,Company Website,17.0
+APP00403,CAND00403,Marketing,2025-09-16,Rejected,Job Portal,43.0
+APP00404,CAND00404, hr ,2025-10-20,Screening,Referral,4.0
+APP00405,CAND00405,Operations,2025-10-02,Offer,Campus,35.0
+APP00406,CAND00406,Finance,2025-08-14,Offer,Company Website,39.0
+APP00407,CAND00407,Operations,2025-09-21,Hired,Company Website,44.0
+APP00408,CAND00408,HR,2025-09-10,Manager Interview,Company Website,15.0
+APP00409,CAND00409,Finance,2025-10-01,Applied,Company Website,22.0
+APP00410,CAND00410,Data,2025-10-03,Hired,Campus,30.0
+APP00411,CAND00411,Engineering,2025-10-31,Manager Interview,LinkedIn,29.0
+APP00412,CAND00412,Sales,2025-08-28,Technical Interview,Campus,2.0
+APP00413,CAND00413,HR,2025-08-31,Screening,Company Website,9.0
+APP00414,CAND00414,Marketing,2025-10-27,Rejected,Referral,35.0
+APP00415,CAND00415,Engineering,2025-10-19,Technical Interview,Job Portal,28.0
+APP00416,CAND00416,Finance,2025-08-24,Screening,LinkedIn,32.0
+APP00417,CAND00417,Data,2025-08-19,Technical Interview,Campus,10.0
+APP00418,CAND00418,Engineering,2025-10-13,Rejected,Campus,5.0
+APP00419,CAND00419,Operations,2025-10-31,Hired,Referral,1.0
+APP00420,CAND00420,Sales,2025-08-24,Rejected,Campus,16.0
+APP00421,CAND00421,Marketing,2025-09-01,Technical Interview,LinkedIn,7.0
+APP00422,CAND00422,Operations,2025-08-21,Hired,Referral,14.0
+APP00423,CAND00423,Marketing,2025-08-02,Screening,Company Website,39.0
+APP00424,CAND00424,Marketing,2025-08-09,Applied,Campus,1.0
+APP00425,CAND00425,Data,2025-08-31,Manager Interview,Campus,35.0
+APP00426,CAND00426,Marketing,2025-09-12,Manager Interview,LinkedIn,5.0
+APP00427,CAND00427,HR,2025-10-20,Screening,Company Website,3.0
+APP00428,CAND00428,Finance,2025-09-24,Technical Interview,Referral,3.0
+APP00429,CAND00429,HR,2025-09-03,Technical Interview,Company Website,43.0
+APP00430,CAND00430,Operations,2025-09-11,Offer,Campus,42.0
+APP00431,CAND00431,Sales,2025-09-25,Offer,LinkedIn,22.0
+APP00432,CAND00432,Engineering,2025-09-24,Hired,Referral,23.0
+APP00433,CAND00433,Sales,2025-10-09,Screening,Campus,8.0
+APP00434,CAND00434,Marketing,2025-09-26,Screening,LinkedIn,7.0
+APP00435,CAND00435,Finance,2025-08-04,Technical Interview,Job Portal,2.0
+APP00436,CAND00436,Operations,2025-09-01,Applied,Job Portal,35.0
+APP00437,CAND00437,HR,2025-08-05,Offer,Referral,28.0
+APP00438,CAND00438,Engineering,2025-10-14,Offer,Referral,9.0
+APP00439,CAND00439,Marketing,2025-09-05,Rejected,Campus,39.0
+APP00440,CAND00440,Sales,2025-10-05,Manager Interview,LinkedIn,6.0
+APP00441,CAND00441,HR,2025-10-25,Hired,Company Website,30.0
+APP00442,CAND00442,HR,2025-09-27,Offer,LinkedIn,5.0
+APP00443,CAND00443,Engineering,2025-10-09,Screening,Campus,44.0
+APP00444,CAND00444,Marketing,2025-08-01,Applied,LinkedIn,2.0
+APP00445,CAND00445,Data,2025-09-24,Hired,Company Website,42.0
+APP00446,CAND00446,Operations,2025-10-07,Hired,Job Portal,8.0
+APP00447,CAND00447,Operations,2025-08-21,Applied,Company Website,9.0
+APP00448,CAND00448,Marketing,2025-10-03,Rejected,Job Portal,12.0
+APP00449,CAND00449,Finance,2025-09-13,Rejected,LinkedIn,15.0
+APP00450,CAND00450,Finance,2025-10-30,Hired,Company Website,16.0
+APP00451,CAND00451,Engineering,2025-08-05,Manager Interview,Referral,
+APP00452,CAND00452,Engineering,2025-09-25,Applied,LinkedIn,35.0
+APP00453,CAND00453,Engineering,2025-08-22,Screening,Referral,28.0
+APP00454,CAND00454,Marketing,2025-08-15,Applied,Campus,15.0
+APP00455,CAND00455,Operations,2025-09-30,Screening,Referral,25.0
+APP00456,CAND00456,Sales,2025-09-27,Manager Interview,Job Portal,35.0
+APP00457,CAND00457,,2025-09-12,Manager Interview,Job Portal,17.0
+APP00458,CAND00458,HR,2025-08-10,Applied,Job Portal,30.0
+APP00459,CAND00459,Finance,2025-08-30,Applied,Campus,36.0
+APP00460,CAND00460,Engineering,2025-09-03,Hired,Campus,42.0
+APP00461,CAND00461,Engineering,2025-09-01,Rejected,Campus,10.0
+APP00462,CAND00462,Engineering,2025-09-09,Hired,LinkedIn,7.0
+APP00463,CAND00463,HR,2025-08-27,Offer,LinkedIn,1.0
+APP00464,CAND00464,HR,2025-10-07,Rejected,Referral,42.0
+APP00465,CAND00465,Marketing,2025-10-07,Applied,Referral,9.0
+APP00466,CAND00466,Operations,2025-10-18,Manager Interview,Job Portal,10.0
+APP00467,CAND00467,Sales,2025-10-11,Rejected,LinkedIn,25.0
+APP00468,CAND00468, hr ,2025-08-15,Screening,Campus,4.0
+APP00469,CAND00469,Data,2025-08-13,Screening,Job Portal,20.0
+APP00470,CAND00470,Operations,2025-10-04,Rejected,Campus,26.0
+APP00471,CAND00471,HR,2025-09-14,Hired,Company Website,17.0
+APP00472,CAND00472,HR,2025-10-31,Hired,Referral,23.0
+APP00473,CAND00473,Engineering,2025-10-28,Offer,Campus,41.0
+APP00474,CAND00474,Data,2025-10-17,Applied,LinkedIn,31.0
+APP00475,CAND00475,Engineering,2025-08-13,Offer,Campus,18.0
+APP00476,CAND00476,Sales,2025-10-21,Offer,Campus,11.0
+APP00477,CAND00477,Engineering,2025-09-16,Technical Interview,Company Website,6.0
+APP00478,CAND00478,Finance,2025-10-08,Hired,Referral,7.0
+APP00479,CAND00479,Data,2025-09-04,Manager Interview,Campus,1.0
+APP00480,CAND00480,Data,2025-08-14,Screening,Company Website,14.0
+APP00481,CAND00481,Data,2025-09-25,Offer,Referral,6.0
+APP00482,CAND00482,Data,2025-08-19,Applied,Company Website,9.0
+APP00483,CAND00483,Finance,2025-08-24,Rejected,Campus,38.0
+APP00484,CAND00484,Operations,2025-10-14,Applied,Campus,30.0
+APP00485,CAND00485,Sales,2025-08-13,Hired,Campus,30.0
+APP00486,CAND00486,Engineering,2025-08-03,Technical Interview,LinkedIn,37.0
+APP00487,CAND00487,HR,2025-10-11,Applied,Company Website,31.0
+APP00488,CAND00488,Finance,2025-10-01,Offer,Job Portal,16.0
+APP00489,CAND00489,HR,2025-08-14,Technical Interview,Company Website,21.0
+APP00490,CAND00490,Finance,2025-08-16,Hired,Company Website,21.0
+APP00491,CAND00491,Engineering,2025-09-03,Technical Interview,Campus,1.0
+APP00492,CAND00492,Engineering,2025-08-31,Screening,Referral,17.0
+APP00493,CAND00493,Sales,2025-10-22,Manager Interview,Referral,35.0
+APP00494,CAND00494,Marketing,2025-08-22,Hired,Referral,16.0
+APP00495,CAND00495,Finance,2025-08-10,Offer,Company Website,15.0
+APP00496,CAND00496, hr ,2025-09-05,Offer,Referral,29.0
+APP00497,CAND00497,Operations,2025-09-10,Technical Interview,Job Portal,34.0
+APP00498,CAND00498,Data,2025-08-04,Applied,Referral,32.0
+APP00499,CAND00499,Data,2025-09-02,Rejected,Company Website,23.0
+APP00500,CAND00500,Finance,2025-10-15,Hired,Job Portal,44.0
+APP00309,CAND00309,Engineering,2025-08-24,Technical Interview,Referral,5.0
+APP00014,CAND00014,Data,2025-08-30,Screening,LinkedIn,11.0
+APP00415,CAND00415,Engineering,2025-10-19,Technical Interview,Job Portal,28.0
+APP00033,CAND00033,Engineering,2025-08-13,Applied,Company Website,15.0
+APP00461,CAND00461,Engineering,2025-09-01,Rejected,Campus,10.0
+APP00156,CAND00156,HR,2025-10-06,Hired,Campus,44.0
+APP00250,CAND00250,Operations,2025-10-04,Screening,Company Website,8.0
+APP00218,CAND00218,Marketing,2025-10-23,Offer,LinkedIn,12.0

@@ -1,0 +1,425 @@
+employee_id,review_period,rating,manager_rating_label,review_status
+EMP0001,2025-H2,3.0,Meets Expectations,completed
+EMP0002,2025-H2,5.0,Outstanding,Completed
+EMP0003,2025-H2,4.0,Meets Expectations,Pending
+EMP0004,2025-H2,4.0,Exceeds Expectations,
+EMP0005,2025-H2,2.0,Exceeds Expectations,completed
+EMP0006,2025-H2,3.0,Needs Improvement,Completed
+EMP0007,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0008,2025-H2,,Meets Expectations,
+EMP0009,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0010,2025-H2,4.0,Outstanding,Pending
+EMP0011,2025-H2,4.0,Needs Improvement,completed
+EMP0012,2025-H2,4.0,Outstanding,
+EMP0013,2025-H2,3.0,Needs Improvement,completed
+EMP0014,2025-H2,2.0,Needs Improvement,completed
+EMP0015,2025-H2,3.0,Outstanding,
+EMP0016,2025-H2,3.0,Meets Expectations,
+EMP0017,2025-H2,3.0,Needs Improvement,Pending
+EMP0018,2025-H2,2.0,Needs Improvement,completed
+EMP0019,2025-H2,3.0,Outstanding,Completed
+EMP0020,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0021,2025-H2,3.0,Meets Expectations,completed
+EMP0022,2025-H2,4.0,Outstanding,completed
+EMP0023,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0024,2025-H2,2.0,Needs Improvement,Pending
+EMP0025,2025-H2,4.0,Outstanding,Pending
+EMP0026,2025-H2,2.0,Outstanding,completed
+EMP0027,2025-H2,4.0,Needs Improvement,
+EMP0028,2025-H2,5.0,Outstanding,
+EMP0029,2025-H2,5.0,Exceeds Expectations,completed
+EMP0030,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0031,2025-H2,1.0,Outstanding,Pending
+EMP0032,2025-H2,4.0,Meets Expectations,Completed
+EMP0033,2025-H2,5.0,Meets Expectations,Completed
+EMP0034,2025-H2,4.0,Meets Expectations,
+EMP0035,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0036,2025-H2,4.0,Meets Expectations,Pending
+EMP0037,2025-H2,4.0,Meets Expectations,Pending
+EMP0038,2025-H2,4.0,Outstanding,completed
+EMP0039,2025-H2,4.0,Meets Expectations,
+EMP0040,2025-H2,4.0,Outstanding,Completed
+EMP0041,2025-H2,5.0,Meets Expectations,
+EMP0042,2025-H2,5.0,Meets Expectations,Completed
+EMP0043,2025-H2,3.0,Needs Improvement,completed
+EMP0044,2025-H2,3.0,Meets Expectations,
+EMP0045,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0046,2025-H2,4.0,Meets Expectations,Pending
+EMP0047,2025-H2,1.0,Exceeds Expectations,Pending
+EMP0048,2025-H2,3.0,Needs Improvement,completed
+EMP0049,2025-H2,2.0,Needs Improvement,
+EMP0050,2025-H2,4.0,Meets Expectations,completed
+EMP0051,2025-H2,3.0,Outstanding,
+EMP0052,2025-H2,2.0,Exceeds Expectations,Pending
+EMP0053,2025-H2,2.0,Needs Improvement,Completed
+EMP0054,2025-H2,5.0,Meets Expectations,Completed
+EMP0055,2025-H2,4.0,Outstanding,
+EMP0056,2025-H2,4.0,Outstanding,
+EMP0057,2025-H2,3.0,Meets Expectations,Completed
+EMP0058,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0059,2025-H2,5.0,Outstanding,
+EMP0060,2025-H2,5.0,Needs Improvement,Completed
+EMP0061,2025-H2,4.0,Meets Expectations,Pending
+EMP0062,2025-H2,4.0,Exceeds Expectations,
+EMP0063,2025-H2,1.0,Needs Improvement,Completed
+EMP0064,2025-H2,4.0,Meets Expectations,completed
+EMP0065,2025-H2,4.0,Meets Expectations,Pending
+EMP0066,2025-H2,3.0,Needs Improvement,Completed
+EMP0067,2025-H2,5.0,Exceeds Expectations,Pending
+EMP0068,2025-H2,5.0,Outstanding,Completed
+EMP0069,2025-H2,4.0,Needs Improvement,Pending
+EMP0070,2025-H2,3.0,Exceeds Expectations,
+EMP0071,2025-H2,3.0,Needs Improvement,
+EMP0072,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0073,2025-H2,4.0,Needs Improvement,Completed
+EMP0074,2025-H2,4.0,Meets Expectations,
+EMP0075,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0076,2025-H2,5.0,Needs Improvement,
+EMP0077,2025-H2,5.0,Needs Improvement,Completed
+EMP0078,2025-H2,4.0,Needs Improvement,
+EMP0079,2025-H2,3.0,Outstanding,Pending
+EMP0080,2025-H2,2.0,Needs Improvement,
+EMP0081,2025-H2,,Outstanding,Pending
+EMP0082,2025-H2,3.0,Outstanding,Completed
+EMP0083,2025-H2,4.0,Needs Improvement,Pending
+EMP0084,2025-H2,1.0,Meets Expectations,Completed
+EMP0085,2025-H2,2.0,Needs Improvement,Pending
+EMP0086,2025-H2,3.0,Outstanding,Pending
+EMP0087,2025-H2,2.0,Outstanding,completed
+EMP0088,2025-H2,,Needs Improvement,Completed
+EMP0089,2025-H2,3.0,Meets Expectations,Completed
+EMP0090,2025-H2,5.0,Needs Improvement,
+EMP0091,2025-H2,4.0,Needs Improvement,completed
+EMP0092,2025-H2,4.0,Meets Expectations,Pending
+EMP0093,2025-H2,4.0,Meets Expectations,Pending
+EMP0094,2025-H2,4.0,Outstanding,
+EMP0095,2025-H2,3.0,Outstanding,Completed
+EMP0096,2025-H2,4.0,Meets Expectations,Completed
+EMP0097,2025-H2,2.0,Needs Improvement,Completed
+EMP0098,2025-H2,4.0,Needs Improvement,
+EMP0099,2025-H2,4.0,Meets Expectations,completed
+EMP0100,2025-H2,5.0,Outstanding,
+EMP0101,2025-H2,4.0,Meets Expectations,Pending
+EMP0102,2025-H2,3.0,Exceeds Expectations,
+EMP0103,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0104,2025-H2,2.0,Needs Improvement,completed
+EMP0105,2025-H2,,Needs Improvement,
+EMP0106,2025-H2,,Exceeds Expectations,Completed
+EMP0107,2025-H2,2.0,Exceeds Expectations,
+EMP0108,2025-H2,2.0,Needs Improvement,
+EMP0109,2025-H2,5.0,Needs Improvement,
+EMP0110,2025-H2,3.0,Meets Expectations,completed
+EMP0111,2025-H2,4.0,Needs Improvement,Pending
+EMP0112,2025-H2,4.0,Outstanding,Pending
+EMP0113,2025-H2,3.0,Outstanding,Completed
+EMP0114,2025-H2,2.0,Exceeds Expectations,completed
+EMP0115,2025-H2,2.0,Meets Expectations,
+EMP0116,2025-H2,3.0,Needs Improvement,
+EMP0117,2025-H2,5.0,Needs Improvement,
+EMP0118,2025-H2,3.0,Needs Improvement,
+EMP0119,2025-H2,5.0,Exceeds Expectations,completed
+EMP0120,2025-H2,4.0,Needs Improvement,Pending
+EMP0121,2025-H2,4.0,Outstanding,completed
+EMP0122,2025-H2,2.0,Exceeds Expectations,
+EMP0123,2025-H2,4.0,Needs Improvement,completed
+EMP0124,2025-H2,4.0,Outstanding,Pending
+EMP0125,2025-H2,3.0,Needs Improvement,
+EMP0126,2025-H2,4.0,Needs Improvement,
+EMP0127,2025-H2,1.0,Needs Improvement,Completed
+EMP0128,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0129,2025-H2,3.0,Meets Expectations,
+EMP0130,2025-H2,3.0,Exceeds Expectations,
+EMP0131,2025-H2,3.0,Needs Improvement,Completed
+EMP0132,2025-H2,3.0,Outstanding,
+EMP0133,2025-H2,4.0,Exceeds Expectations,completed
+EMP0134,2025-H2,2.0,Exceeds Expectations,completed
+EMP0135,2025-H2,4.0,Exceeds Expectations,
+EMP0136,2025-H2,3.0,Outstanding,Completed
+EMP0137,2025-H2,4.0,Outstanding,
+EMP0138,2025-H2,4.0,Outstanding,
+EMP0139,2025-H2,4.0,Meets Expectations,completed
+EMP0140,2025-H2,3.0,Meets Expectations,Completed
+EMP0141,2025-H2,4.0,Exceeds Expectations,completed
+EMP0142,2025-H2,2.0,Exceeds Expectations,Completed
+EMP0143,2025-H2,,Outstanding,completed
+EMP0144,2025-H2,3.0,Outstanding,Completed
+EMP0145,2025-H2,4.0,Meets Expectations,Completed
+EMP0146,2025-H2,4.0,Needs Improvement,Pending
+EMP0147,2025-H2,5.0,Exceeds Expectations,
+EMP0148,2025-H2,3.0,Needs Improvement,
+EMP0149,2025-H2,,Outstanding,Pending
+EMP0150,2025-H2,3.0,Needs Improvement,Completed
+EMP0151,2025-H2,3.0,Outstanding,Completed
+EMP0152,2025-H2,3.0,Needs Improvement,
+EMP0153,2025-H2,4.0,Meets Expectations,Completed
+EMP0154,2025-H2,4.0,Exceeds Expectations,completed
+EMP0155,2025-H2,2.0,Needs Improvement,completed
+EMP0156,2025-H2,4.0,Outstanding,Pending
+EMP0157,2025-H2,4.0,Outstanding,completed
+EMP0158,2025-H2,4.0,Outstanding,Completed
+EMP0159,2025-H2,4.0,Outstanding,
+EMP0160,2025-H2,2.0,Needs Improvement,Completed
+EMP0161,2025-H2,4.0,Needs Improvement,Completed
+EMP0162,2025-H2,3.0,Meets Expectations,Completed
+EMP0163,2025-H2,4.0,Needs Improvement,Completed
+EMP0164,2025-H2,2.0,Exceeds Expectations,Pending
+EMP0165,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0166,2025-H2,2.0,Needs Improvement,
+EMP0167,2025-H2,4.0,Outstanding,Pending
+EMP0168,2025-H2,,Outstanding,Pending
+EMP0169,2025-H2,4.0,Exceeds Expectations,
+EMP0170,2025-H2,4.0,Outstanding,Completed
+EMP0171,2025-H2,3.0,Exceeds Expectations,
+EMP0172,2025-H2,5.0,Outstanding,
+EMP0173,2025-H2,3.0,Meets Expectations,Pending
+EMP0174,2025-H2,3.0,Exceeds Expectations,completed
+EMP0175,2025-H2,4.0,Meets Expectations,Completed
+EMP0176,2025-H2,3.0,Exceeds Expectations,completed
+EMP0177,2025-H2,4.0,Needs Improvement,Pending
+EMP0178,2025-H2,5.0,Outstanding,Completed
+EMP0179,2025-H2,3.0,Needs Improvement,
+EMP0180,2025-H2,4.0,Needs Improvement,
+EMP0181,2025-H2,3.0,Outstanding,Completed
+EMP0182,2025-H2,4.0,Needs Improvement,completed
+EMP0183,2025-H2,4.0,Outstanding,Pending
+EMP0184,2025-H2,3.0,Needs Improvement,Completed
+EMP0185,2025-H2,5.0,Exceeds Expectations,completed
+EMP0186,2025-H2,5.0,Meets Expectations,Pending
+EMP0187,2025-H2,4.0,Needs Improvement,Completed
+EMP0188,2025-H2,2.0,Exceeds Expectations,completed
+EMP0189,2025-H2,4.0,Exceeds Expectations,
+EMP0190,2025-H2,2.0,Outstanding,Pending
+EMP0191,2025-H2,1.0,Outstanding,
+EMP0192,2025-H2,3.0,Exceeds Expectations,
+EMP0193,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0194,2025-H2,4.0,Outstanding,completed
+EMP0195,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0196,2025-H2,,Needs Improvement,
+EMP0197,2025-H2,2.0,Meets Expectations,completed
+EMP0198,2025-H2,5.0,Meets Expectations,
+EMP0199,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0200,2025-H2,3.0,Outstanding,
+EMP0201,2025-H2,4.0,Outstanding,
+EMP0202,2025-H2,4.0,Outstanding,
+EMP0203,2025-H2,2.0,Outstanding,Pending
+EMP0204,2025-H2,2.0,Meets Expectations,Completed
+EMP0205,2025-H2,3.0,Exceeds Expectations,completed
+EMP0206,2025-H2,4.0,Meets Expectations,completed
+EMP0207,2025-H2,3.0,Exceeds Expectations,completed
+EMP0208,2025-H2,3.0,Exceeds Expectations,
+EMP0209,2025-H2,1.0,Outstanding,Completed
+EMP0210,2025-H2,3.0,Meets Expectations,completed
+EMP0211,2025-H2,3.0,Needs Improvement,Completed
+EMP0212,2025-H2,5.0,Outstanding,Pending
+EMP0213,2025-H2,3.0,Outstanding,Completed
+EMP0214,2025-H2,4.0,Exceeds Expectations,completed
+EMP0215,2025-H2,3.0,Meets Expectations,
+EMP0216,2025-H2,2.0,Needs Improvement,completed
+EMP0217,2025-H2,1.0,Meets Expectations,
+EMP0218,2025-H2,3.0,Meets Expectations,Pending
+EMP0219,2025-H2,5.0,Exceeds Expectations,completed
+EMP0220,2025-H2,3.0,Outstanding,Pending
+EMP0221,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0222,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0223,2025-H2,4.0,Needs Improvement,completed
+EMP0224,2025-H2,,Exceeds Expectations,completed
+EMP0225,2025-H2,3.0,Needs Improvement,completed
+EMP0226,2025-H2,2.0,Needs Improvement,Completed
+EMP0227,2025-H2,2.0,Exceeds Expectations,
+EMP0228,2025-H2,4.0,Meets Expectations,completed
+EMP0229,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0230,2025-H2,,Exceeds Expectations,Pending
+EMP0231,2025-H2,2.0,Needs Improvement,Pending
+EMP0232,2025-H2,4.0,Outstanding,
+EMP0233,2025-H2,5.0,Exceeds Expectations,completed
+EMP0234,2025-H2,5.0,Outstanding,
+EMP0235,2025-H2,5.0,Outstanding,Completed
+EMP0236,2025-H2,2.0,Meets Expectations,
+EMP0237,2025-H2,2.0,Needs Improvement,completed
+EMP0238,2025-H2,4.0,Outstanding,
+EMP0239,2025-H2,5.0,Needs Improvement,Completed
+EMP0240,2025-H2,3.0,Meets Expectations,
+EMP0241,2025-H2,4.0,Needs Improvement,Completed
+EMP0242,2025-H2,,Outstanding,Pending
+EMP0243,2025-H2,2.0,Outstanding,Pending
+EMP0244,2025-H2,3.0,Outstanding,completed
+EMP0245,2025-H2,3.0,Needs Improvement,completed
+EMP0246,2025-H2,4.0,Needs Improvement,Pending
+EMP0247,2025-H2,4.0,Outstanding,completed
+EMP0248,2025-H2,4.0,Meets Expectations,Completed
+EMP0249,2025-H2,,Meets Expectations,
+EMP0250,2025-H2,4.0,Meets Expectations,Completed
+EMP0251,2025-H2,3.0,Exceeds Expectations,
+EMP0252,2025-H2,4.0,Outstanding,Completed
+EMP0253,2025-H2,4.0,Outstanding,Pending
+EMP0254,2025-H2,3.0,Exceeds Expectations,completed
+EMP0255,2025-H2,5.0,Exceeds Expectations,completed
+EMP0256,2025-H2,5.0,Meets Expectations,completed
+EMP0257,2025-H2,5.0,Needs Improvement,Completed
+EMP0258,2025-H2,4.0,Needs Improvement,Pending
+EMP0259,2025-H2,4.0,Meets Expectations,
+EMP0260,2025-H2,,Needs Improvement,Pending
+EMP0261,2025-H2,5.0,Outstanding,Completed
+EMP0262,2025-H2,4.0,Meets Expectations,Completed
+EMP0263,2025-H2,4.0,Exceeds Expectations,
+EMP0264,2025-H2,,Meets Expectations,Pending
+EMP0265,2025-H2,3.0,Exceeds Expectations,
+EMP0266,2025-H2,4.0,Meets Expectations,Completed
+EMP0267,2025-H2,5.0,Needs Improvement,Completed
+EMP0268,2025-H2,1.0,Outstanding,Pending
+EMP0269,2025-H2,3.0,Outstanding,Completed
+EMP0270,2025-H2,5.0,Exceeds Expectations,
+EMP0271,2025-H2,2.0,Meets Expectations,Completed
+EMP0272,2025-H2,3.0,Meets Expectations,completed
+EMP0273,2025-H2,,Needs Improvement,completed
+EMP0274,2025-H2,4.0,Exceeds Expectations,
+EMP0275,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0276,2025-H2,5.0,Meets Expectations,Completed
+EMP0277,2025-H2,3.0,Exceeds Expectations,
+EMP0278,2025-H2,3.0,Needs Improvement,Pending
+EMP0279,2025-H2,4.0,Exceeds Expectations,
+EMP0280,2025-H2,3.0,Outstanding,Pending
+EMP0281,2025-H2,3.0,Meets Expectations,Completed
+EMP0282,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0283,2025-H2,5.0,Outstanding,completed
+EMP0284,2025-H2,3.0,Outstanding,completed
+EMP0285,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0286,2025-H2,4.0,Needs Improvement,Completed
+EMP0287,2025-H2,4.0,Exceeds Expectations,completed
+EMP0288,2025-H2,4.0,Meets Expectations,completed
+EMP0289,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0290,2025-H2,1.0,Outstanding,completed
+EMP0291,2025-H2,4.0,Meets Expectations,Pending
+EMP0292,2025-H2,2.0,Outstanding,
+EMP0293,2025-H2,4.0,Meets Expectations,Pending
+EMP0294,2025-H2,4.0,Outstanding,Completed
+EMP0295,2025-H2,3.0,Meets Expectations,completed
+EMP0296,2025-H2,4.0,Needs Improvement,Pending
+EMP0297,2025-H2,5.0,Outstanding,
+EMP0298,2025-H2,5.0,Needs Improvement,Pending
+EMP0299,2025-H2,3.0,Outstanding,Completed
+EMP0300,2025-H2,3.0,Meets Expectations,Completed
+EMP0301,2025-H2,4.0,Meets Expectations,completed
+EMP0302,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0303,2025-H2,2.0,Meets Expectations,
+EMP0304,2025-H2,2.0,Needs Improvement,
+EMP0305,2025-H2,3.0,Outstanding,
+EMP0306,2025-H2,5.0,Meets Expectations,Pending
+EMP0307,2025-H2,3.0,Needs Improvement,Completed
+EMP0308,2025-H2,2.0,Needs Improvement,Completed
+EMP0309,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0310,2025-H2,3.0,Needs Improvement,
+EMP0311,2025-H2,3.0,Meets Expectations,completed
+EMP0312,2025-H2,4.0,Outstanding,Pending
+EMP0313,2025-H2,5.0,Meets Expectations,Pending
+EMP0314,2025-H2,1.0,Meets Expectations,
+EMP0315,2025-H2,4.0,Meets Expectations,
+EMP0316,2025-H2,1.0,Meets Expectations,completed
+EMP0317,2025-H2,2.0,Exceeds Expectations,Completed
+EMP0318,2025-H2,3.0,Meets Expectations,Pending
+EMP0319,2025-H2,5.0,Meets Expectations,Pending
+EMP0320,2025-H2,4.0,Outstanding,completed
+EMP0321,2025-H2,4.0,Needs Improvement,Pending
+EMP0322,2025-H2,1.0,Needs Improvement,Pending
+EMP0323,2025-H2,4.0,Needs Improvement,Completed
+EMP0324,2025-H2,3.0,Meets Expectations,completed
+EMP0325,2025-H2,2.0,Outstanding,completed
+EMP0326,2025-H2,1.0,Meets Expectations,completed
+EMP0327,2025-H2,5.0,Meets Expectations,
+EMP0328,2025-H2,3.0,Outstanding,completed
+EMP0329,2025-H2,4.0,Meets Expectations,
+EMP0330,2025-H2,4.0,Exceeds Expectations,completed
+EMP0331,2025-H2,,Exceeds Expectations,completed
+EMP0332,2025-H2,,Meets Expectations,Completed
+EMP0333,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0334,2025-H2,4.0,Meets Expectations,Completed
+EMP0335,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0336,2025-H2,4.0,Outstanding,completed
+EMP0337,2025-H2,5.0,Outstanding,Pending
+EMP0338,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0339,2025-H2,1.0,Outstanding,Pending
+EMP0340,2025-H2,2.0,Needs Improvement,Pending
+EMP0341,2025-H2,4.0,Outstanding,completed
+EMP0342,2025-H2,5.0,Needs Improvement,Completed
+EMP0343,2025-H2,2.0,Needs Improvement,Completed
+EMP0344,2025-H2,2.0,Meets Expectations,Pending
+EMP0345,2025-H2,2.0,Exceeds Expectations,Completed
+EMP0346,2025-H2,3.0,Outstanding,Completed
+EMP0347,2025-H2,2.0,Outstanding,completed
+EMP0348,2025-H2,3.0,Needs Improvement,completed
+EMP0349,2025-H2,3.0,Meets Expectations,
+EMP0350,2025-H2,4.0,Meets Expectations,completed
+EMP0351,2025-H2,4.0,Exceeds Expectations,completed
+EMP0352,2025-H2,4.0,Needs Improvement,Pending
+EMP0353,2025-H2,2.0,Outstanding,completed
+EMP0354,2025-H2,4.0,Outstanding,Pending
+EMP0355,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0356,2025-H2,4.0,Meets Expectations,
+EMP0357,2025-H2,4.0,Meets Expectations,Pending
+EMP0358,2025-H2,3.0,Needs Improvement,Completed
+EMP0359,2025-H2,3.0,Needs Improvement,Completed
+EMP0360,2025-H2,5.0,Outstanding,completed
+EMP0361,2025-H2,5.0,Meets Expectations,Pending
+EMP0362,2025-H2,3.0,Exceeds Expectations,
+EMP0363,2025-H2,3.0,Outstanding,Completed
+EMP0364,2025-H2,2.0,Exceeds Expectations,completed
+EMP0365,2025-H2,4.0,Meets Expectations,Completed
+EMP0366,2025-H2,4.0,Exceeds Expectations,
+EMP0367,2025-H2,4.0,Needs Improvement,
+EMP0368,2025-H2,2.0,Meets Expectations,Completed
+EMP0369,2025-H2,2.0,Exceeds Expectations,
+EMP0370,2025-H2,5.0,Meets Expectations,Completed
+EMP0371,2025-H2,4.0,Outstanding,Pending
+EMP0372,2025-H2,3.0,Exceeds Expectations,completed
+EMP0373,2025-H2,3.0,Needs Improvement,completed
+EMP0374,2025-H2,3.0,Outstanding,completed
+EMP0375,2025-H2,4.0,Needs Improvement,
+EMP0376,2025-H2,3.0,Needs Improvement,Pending
+EMP0377,2025-H2,5.0,Meets Expectations,Pending
+EMP0378,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0379,2025-H2,3.0,Exceeds Expectations,Completed
+EMP0380,2025-H2,4.0,Exceeds Expectations,
+EMP0381,2025-H2,1.0,Outstanding,completed
+EMP0382,2025-H2,4.0,Outstanding,Completed
+EMP0383,2025-H2,3.0,Needs Improvement,Pending
+EMP0384,2025-H2,4.0,Outstanding,completed
+EMP0385,2025-H2,3.0,Outstanding,completed
+EMP0386,2025-H2,5.0,Meets Expectations,Completed
+EMP0387,2025-H2,5.0,Exceeds Expectations,completed
+EMP0388,2025-H2,3.0,Meets Expectations,Pending
+EMP0389,2025-H2,5.0,Needs Improvement,Pending
+EMP0390,2025-H2,2.0,Meets Expectations,Pending
+EMP0391,2025-H2,3.0,Needs Improvement,
+EMP0392,2025-H2,1.0,Meets Expectations,completed
+EMP0393,2025-H2,3.0,Needs Improvement,Pending
+EMP0394,2025-H2,2.0,Meets Expectations,
+EMP0395,2025-H2,4.0,Outstanding,Pending
+EMP0396,2025-H2,4.0,Meets Expectations,
+EMP0397,2025-H2,2.0,Meets Expectations,Pending
+EMP0398,2025-H2,4.0,Meets Expectations,Completed
+EMP0399,2025-H2,3.0,Meets Expectations,Pending
+EMP0400,2025-H2,3.0,Exceeds Expectations,Pending
+EMP0401,2025-H2,2.0,Outstanding,completed
+EMP0402,2025-H2,4.0,Meets Expectations,completed
+EMP0403,2025-H2,4.0,Meets Expectations,Completed
+EMP0404,2025-H2,5.0,Meets Expectations,Pending
+EMP0405,2025-H2,3.0,Outstanding,Pending
+EMP0406,2025-H2,3.0,Meets Expectations,completed
+EMP0407,2025-H2,3.0,Meets Expectations,Completed
+EMP0408,2025-H2,4.0,Outstanding,Completed
+EMP0409,2025-H2,3.0,Exceeds Expectations,
+EMP0410,2025-H2,3.0,Outstanding,
+EMP0411,2025-H2,4.0,Meets Expectations,
+EMP0412,2025-H2,5.0,Outstanding,Pending
+EMP0413,2025-H2,4.0,Needs Improvement,Pending
+EMP0414,2025-H2,5.0,Exceeds Expectations,completed
+EMP0415,2025-H2,4.0,Needs Improvement,
+EMP0416,2025-H2,4.0,Exceeds Expectations,Completed
+EMP0417,2025-H2,1.0,Exceeds Expectations,completed
+EMP0418,2025-H2,3.0,Outstanding,
+EMP0419,2025-H2,4.0,Outstanding,Completed
+EMP0420,2025-H2,3.0,Meets Expectations,completed
+EMP0139,2025-H2,4.0,Meets Expectations,completed
+EMP0285,2025-H2,4.0,Exceeds Expectations,Pending
+EMP0054,2025-H2,5.0,Meets Expectations,Completed
+EMP0350,2025-H2,4.0,Meets Expectations,completed
