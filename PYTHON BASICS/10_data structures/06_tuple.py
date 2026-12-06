@@ -24,7 +24,12 @@ print(numbers[-1])
                           # Slicing
 nu = (10, 20, 30, 40, 50)
 print(nu[1:4])  
-
+print(nu[0]) 
+print(nu[:3]) 
+print(nu[2:]) 
+print(nu[::2]) 
+print(nu[-1:-7:-1]) 
+print(nu[::-1]) 
 
                          # Tuple Operations
 a = (1, 2)
