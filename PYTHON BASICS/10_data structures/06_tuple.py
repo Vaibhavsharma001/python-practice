@@ -5,7 +5,7 @@
 t1 = ()
 
 # Tuple with elements
-t2 = (1, 2, 3)
+t2 = (1, 2, 3,"Hello",3.14, True)
 
 # Tuple without parentheses
 t3 = 4, 5, 6
